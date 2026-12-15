@@ -1068,3 +1068,86 @@ a.mcard:hover,.mh:hover{background:rgba(255,255,255,.08);border-color:rgba(212,1
   .v-t b{font-size:20px}
   .v-row small{display:none}
 }
+/* 16. 12.: kalkulator pozicije (/kalkulator-pozicije/) */
+.kc-hero{padding-bottom:40px}
+.kc-hero h1{max-width:13em}
+.kc-wrap{padding-bottom:24px}
+.kc{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:24px;align-items:start}
+.kc-in{display:grid;gap:16px}
+.kc-g{border:0;padding:28px;border-radius:24px;background:rgba(255,255,255,.04);display:grid;gap:16px}
+.kc-g legend{float:left;width:100%;font-size:20px;font-weight:600;letter-spacing:-.01em;margin-bottom:4px}
+.kc-row{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.kc-row>.grow{flex:1 1 180px}
+.kc-f{display:grid;gap:6px;font-size:15px;color:var(--ink2)}
+.kc-f small{font-size:13px;color:var(--ink3)}
+.kc input:not([type=radio]),.kc select{height:56px;padding:0 16px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(5,8,20,.7);color:var(--ink);font:500 18px "Inter Tight";width:100%;font-variant-numeric:tabular-nums;transition:border-color .2s,box-shadow .2s}
+.kc input:focus,.kc select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(45,212,200,.18)}
+.seg{display:inline-flex;padding:4px;border-radius:14px;background:rgba(5,8,20,.7);border:1px solid rgba(255,255,255,.14);height:56px}
+.seg.wide{display:flex;height:auto}
+.seg label{position:relative;flex:1;display:flex}
+.seg input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.seg span{flex:1;display:flex;align-items:center;justify-content:center;min-width:56px;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;color:var(--ink2);text-align:center;transition:background .2s,color .2s}
+.seg input:checked+span{background:var(--teal);color:#04201E}
+.seg input:focus-visible+span{outline:2px solid var(--teal);outline-offset:2px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:transparent;color:var(--ink2);font:600 15px "Inter Tight";cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+.chips button:hover{color:var(--ink);border-color:rgba(255,255,255,.3)}
+.chips button.on{background:rgba(45,212,200,.14);border-color:var(--teal);color:var(--ink)}
+.kc-out{position:sticky;top:100px;padding:28px;border-radius:24px;background:linear-gradient(180deg,rgba(45,212,200,.1),rgba(45,212,200,.03));border:1px solid rgba(45,212,200,.3)}
+.kc-big span{display:block;font-size:15px;color:var(--ink2)}
+.kc-big output{display:block;margin-top:4px;font-size:clamp(44px,4.4vw,60px);line-height:1.05;font-weight:700;letter-spacing:-.035em;color:var(--teal);font-variant-numeric:tabular-nums}
+.kc-copy{margin-top:12px;height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(45,212,200,.45);background:transparent;color:var(--ink);font:600 14px "Inter Tight";cursor:pointer}
+.kc-copy:hover{background:rgba(45,212,200,.14)}
+.kc-split{margin-top:12px;font-size:15px;color:var(--ink)}
+.kc-list{margin-top:20px;display:grid}
+.kc-list div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid rgba(255,255,255,.08)}
+.kc-list dt{font-size:15px;color:var(--ink2)}
+.kc-list dd{font-size:15px;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.kc-warn{margin-top:16px;padding:14px 16px;border-radius:14px;background:rgba(229,103,122,.1);border:1px solid rgba(229,103,122,.35);font-size:15px;line-height:1.5;color:#F6C1C9}
+.kc-how{margin-top:16px}
+.kc-how summary{cursor:pointer;font-size:15px;font-weight:600;color:var(--ink2)}
+.kc-how summary:hover{color:var(--ink)}
+.kc-formula{margin-top:8px;font-size:14px;line-height:1.6;color:var(--ink2);font-variant-numeric:tabular-nums}
+.kc-series{margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08)}
+.kc-series b{font-size:14px;color:var(--ink2);font-weight:500}
+.kc-ser{margin-top:10px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.kc-ser div{padding:10px 12px;border-radius:12px;background:rgba(5,8,20,.5)}
+.kc-ser span{display:block;font-size:12px;color:var(--ink3)}
+.kc-ser b{display:block;margin-top:2px;font-size:16px;color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+.kc-src{margin-top:16px;font-size:13px;color:var(--ink3);max-width:60em}
+.kc-nojs{padding:16px;color:var(--ink2)}
+.kc-text{padding-top:48px}
+.kc-art{max-width:760px}
+.v-tool{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:28px 32px;border-radius:24px;background:rgba(45,212,200,.07);border:1px solid rgba(45,212,200,.3);transition:border-color .25s,background .25s}
+.v-tool:hover{border-color:var(--teal);background:rgba(45,212,200,.1)}
+.v-tool b{display:block;font-size:24px;letter-spacing:-.02em}
+.v-tool span{display:block;margin-top:6px;font-size:17px;color:var(--ink2)}
+.v-tool small{flex:none;display:flex;align-items:center;gap:6px;font-size:15px;font-weight:600;color:var(--teal)}
+.v-tool small svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8}
+.calc-more{display:inline-block;margin-top:14px;font-size:15px;font-weight:600;color:var(--teal)!important}
+@media (max-width:980px){
+  .kc{grid-template-columns:1fr}
+  .kc-out{position:static}
+}
+@media (max-width:599px){
+  .kc-g,.kc-out{padding:20px}
+  .kc-row{flex-direction:column;align-items:stretch}
+  .kc-row>.grow{flex:none}
+  .seg{width:100%}
+  .seg.wide{flex-direction:column}
+  .kc-list dd{max-width:60%}
+  .v-tool{flex-direction:column;align-items:flex-start;padding:24px}
+  .v-tool b{font-size:20px}
+}
+.kc [hidden]{display:none!important}
+.kc-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:40;display:flex;align-items:center;gap:12px;padding:14px 20px;border-radius:18px;background:#0B2A2A;border:1px solid rgba(45,212,200,.5);box-shadow:0 12px 32px rgba(0,0,0,.5)}
+.kc-bar span{font-size:14px;color:var(--ink2)}
+.kc-bar b{font-size:22px;font-weight:700;color:var(--teal);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.kc-bar small{margin-left:auto;font-size:14px;color:var(--ink2)}
+@media (max-width:599px){
+  .kc-row.inl{flex-direction:row;align-items:flex-end;flex-wrap:nowrap}
+  .kc-row.inl>.grow{flex:1 1 auto;min-width:0}
+  .kc-row.inl .seg{width:auto}
+  .kc-row.inl .seg span{min-width:48px;padding:10px}
+  .kc-list dd{font-size:14px}
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="hr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalkulator pozicije, lota i rizika za forex i zlato · Uspon Elite</title>
+<meta name="description" content="Besplatni kalkulator pozicije i rizika na hrvatskom: koliki lot uzeti za zlato (XAUUSD) i forex prema riziku od 1 %, stop lossu i računu u eurima ili dolarima. Uz take profit, više ulaza i objašnjenje izračuna.">
+<link rel="canonical" href="https://usponelite.com/kalkulator-pozicije/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Uspon Elite"><meta property="og:locale" content="hr_HR">
+<meta property="og:title" content="Kalkulator pozicije, lota i rizika za forex i zlato · Uspon Elite"><meta property="og:description" content="Besplatni kalkulator pozicije i rizika na hrvatskom: koliki lot uzeti za zlato (XAUUSD) i forex prema riziku od 1 %, stop lossu i računu u eurima ili dolarima. Uz take profit, više ulaza i objašnjenje izračuna."><meta property="og:url" content="https://usponelite.com/kalkulator-pozicije/">
+<meta property="og:image" content="https://usponelite.com/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://usponelite.com/img/og.jpg">
+<link rel="apple-touch-icon" href="../img/mark.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Kalkulator pozicije za forex i zlato", "url": "https://usponelite.com/kalkulator-pozicije/", "inLanguage": "hr", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Uspon Elite", "url": "https://usponelite.com/"}, "description": "Besplatni kalkulator pozicije i rizika na hrvatskom: koliki lot uzeti za zlato (XAUUSD) i forex prema riziku od 1 %, stop lossu i računu u eurima ili dolarima. Uz take profit, više ulaza i objašnjenje izračuna."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kako izračunati veličinu pozicije?", "acceptedAnswer": {"@type": "Answer", "text": "Podijeli iznos koji riskiraš s udaljenošću stop lossa u pipsima i s vrijednošću jednog pipa za 1 lot. Primjer: 10 $ rizika / (50 pipsa × 10 $) = 0,02 lota. Kalkulator iznad to radi umjesto tebe, i za račun u eurima."}}, {"@type": "Question", "name": "Što znači 1 % rizika?", "acceptedAnswer": {"@type": "Answer", "text": "Ako trade udari u stop loss, izgubiš 1 % računa. Na računu od 1000 € to je 10 €. Lot se namješta tako da gubitak na stop lossu bude točno taj iznos, bez obzira na to koliko je stop loss udaljen."}}, {"@type": "Question", "name": "Koliki lot za 1000 eura?", "acceptedAnswer": {"@type": "Answer", "text": "Ovisi o stop lossu. Uz rizik od 1 % (10 €) i stop loss od 50 pipsa na zlatu to je oko 0,02 lota. Uz stop loss od 25 pipsa bilo bi 0,04 lota. Lot se uvijek računa iz rizika i stop lossa, a ne iz veličine računa."}}, {"@type": "Question", "name": "Koliko vrijedi pip na zlatu?", "acceptedAnswer": {"@type": "Answer", "text": "Kod većine brokera 1 pip na zlatu je pomak od 0,10 $, a 1 lot je 100 unci, pa pip vrijedi 10 $ po lotu, odnosno 0,10 $ uz 0,01 lota. Neki brokeri broje drukčije, zato u MetaTraderu provjeri specifikaciju simbola."}}, {"@type": "Question", "name": "Zašto mi kalkulator kaže da je lot premali?", "acceptedAnswer": {"@type": "Answer", "text": "Najmanji lot kod većine brokera je 0,01. Ako je stop loss jako širok, a račun mali, ni 0,01 ne stane u tvoj rizik. Tad je bolje suziti stop loss na smislenije mjesto ili preskočiti trade nego povećati rizik."}}, {"@type": "Question", "name": "Je li ovaj kalkulator točan za mog brokera?", "acceptedAnswer": {"@type": "Answer", "text": "Računa po standardnim specifikacijama (1 lot = 100.000 jedinica valute ili 100 unci zlata), za indekse po OANDA-inim specifikacijama, i po dnevnom tečaju Europske središnje banke. Kod većine brokera rezultat je isti, ali u MetaTraderu uvijek provjeri iznos prije ulaza."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Početna", "item": "https://usponelite.com/"}, {"@type": "ListItem", "position": 2, "name": "Kalkulator pozicije", "item": "https://usponelite.com/kalkulator-pozicije/"}]}]}</script>
+<meta name="theme-color" content="#05060A">
+<link rel="icon" href="../img/mark.png">
+<link rel="preload" href="../fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../d4.css">
+</head>
+<body>
+<a class="skip" href="#main">Preskoči na sadržaj</a>
+<div class="sky" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div></div>
+<header class="nav" id="nav"><div class="wrap nav-in">
+  <a class="brand" href="../" aria-label="Uspon Elite, početna"><img class="bl" src="../img/logo-full-360.png" alt="" width="158" height="180"><span class="bt">Uspon Elite</span></a>
+  <nav class="links" aria-label="Glavni izbornik"><a href="../tko-smo/">Tko smo mi</a><div class="dd"><a href="../iznutra/">Iznutra<svg class="car" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></a><div class="dd-m"><div class="dd-in"><a href="../iznutra/#live"><b>Live sesije</b><span>Kay trejda zlato uživo, pon-čet 14-16 h</span></a><a href="../edukacija/"><b>Edukacija</b><span>6 edukacija i 7 PDF vodiča</span></a><a href="../trade-ideje/"><b>Trade ideje</b><span>Gold Momentum, Swing Gold, Uspon Elite Trading</span></a><a href="../automatizacije/"><b>Copy trading</b><span>Uspon Elite AI i WS Gold</span></a><a href="../iznutra/#zajednica"><b>Zajednica</b><span>Community chat i eventi uživo</span></a><a href="../iznutra/#portal"><b>Portal</b><span>Sve na jednom mjestu</span></a></div></div></div><a href="../zero-to-trader/">Zero to Trader</a><a href="../free-trial/">Free trial</a><a href="../recenzije/">Recenzije</a><a href="../vodici/">Vodiči</a><a href="../pitanja/">Pitanja</a></nav>
+  <div class="nav-r">
+    
+    <a class="login" href="https://portal.usponelite.com" target="_blank" rel="noopener">Prijava</a>
+    <a class="btn gold sm" href="https://t.me/+A08JT_qS7dE4ZDg0" target="_blank" rel="noopener">Probaj besplatno</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Izbornik"><span></span><span></span></button>
+  </div>
+</div>
+<div class="mnav wrap" id="mnav" hidden>
+  <div class="mgrid">
+    <a class="mcard" href="../tko-smo/"><b>Tko smo mi</b><span>Priča, osnivači i ciljevi</span></a>
+    <div class="mcard big">
+      <a class="mh" href="../iznutra/"><b>Kako izgleda iznutra</b><span>Sve što dobiješ kao član</span></a>
+      <div class="msub"><a href="../iznutra/#live">Live sesije</a><a href="../edukacija/">Edukacija</a><a href="../trade-ideje/">Trade ideje</a><a href="../automatizacije/">Copy trading</a><a href="../iznutra/#zajednica">Zajednica</a><a href="../iznutra/#portal">Portal</a></div>
+    </div>
+    <a class="mcard" href="../zero-to-trader/"><b>Zero to Trader</b><span>Akademija za 60 USD</span></a><a class="mcard" href="../free-trial/"><b>Free trial</b><span>5 dana besplatno</span></a><a class="mcard" href="../recenzije/"><b>Recenzije</b><span>Što kažu članovi</span></a><a class="mcard" href="../vodici/"><b>Vodiči</b><span>Besplatno, na hrvatskom</span></a><a class="mcard" href="../pitanja/"><b>Pitanja</b><span>Prije ulaska</span></a>
+  </div>
+  <div class="mact"><a class="btn gold" href="../pristup/">Kako ući<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a><a class="btn glass" href="https://portal.usponelite.com" target="_blank" rel="noopener">Prijava u portal</a></div>
+  
+</div></header>
+<main id="main">
+<section class="sec g-hero kc-hero" id="top"><div class="wrap">
+  <h1>Kalkulator pozicije za forex i zlato</h1>
+  <p class="lead">Upiši račun, rizik i stop loss, a kalkulator ti kaže koliki lot uzeti. Radi za račun u eurima i dolarima, za zlato i glavne valutne parove, s take profitom i podjelom na više ulaza.</p>
+</div></section>
+<section class="kc-wrap"><div class="wrap">
+<div class="kc" id="kc" data-rates='{"EUR": 0.93171, "JPY": 162.04, "CHF": 0.86844, "CAD": 1.4432, "GBP": 0.7797}' data-syms='{"XAUUSD": {"pip": 0.1, "cur": "USD", "pv": 10, "dec": 2, "step": 0.01, "pts": false}, "EURUSD": {"pip": 0.0001, "cur": "USD", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "GBPUSD": {"pip": 0.0001, "cur": "USD", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "AUDUSD": {"pip": 0.0001, "cur": "USD", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "NZDUSD": {"pip": 0.0001, "cur": "USD", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "USDJPY": {"pip": 0.01, "cur": "JPY", "pv": 1000, "dec": 3, "step": 0.01, "pts": false}, "EURJPY": {"pip": 0.01, "cur": "JPY", "pv": 1000, "dec": 3, "step": 0.01, "pts": false}, "GBPJPY": {"pip": 0.01, "cur": "JPY", "pv": 1000, "dec": 3, "step": 0.01, "pts": false}, "USDCHF": {"pip": 0.0001, "cur": "CHF", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "USDCAD": {"pip": 0.0001, "cur": "CAD", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "EURGBP": {"pip": 0.0001, "cur": "GBP", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "US30": {"pip": 1, "cur": "USD", "pv": 5, "dec": 1, "step": 0.002, "pts": true}, "NAS100": {"pip": 1, "cur": "USD", "pv": 20, "dec": 1, "step": 0.001, "pts": true}, "OTHER": {"pip": 1, "cur": "USD", "pv": 1, "dec": 2, "step": 0.01, "pts": true}}'>
+ <form class="kc-in" novalidate>
+  <fieldset class="kc-g"><legend>Račun i rizik</legend>
+   <div class="kc-row inl">
+    <label class="kc-f grow">Iznos računa<input name="acc" inputmode="decimal" value="1000" autocomplete="off"></label>
+    <div class="seg" role="radiogroup" aria-label="Valuta računa"><label><input type="radio" name="cur" value="EUR" checked><span>EUR</span></label><label><input type="radio" name="cur" value="USD"><span>USD</span></label></div>
+   </div>
+   <div class="kc-row inl">
+    <label class="kc-f grow"><span class="kc-rl">Rizik po tradeu</span><input name="risk" inputmode="decimal" value="1" autocomplete="off"></label>
+    <div class="seg" role="radiogroup" aria-label="Rizik u"><label><input type="radio" name="rmode" value="pct" checked><span>%</span></label><label><input type="radio" name="rmode" value="amt"><span class="kc-cur">€</span></label></div>
+   </div>
+   <div class="chips" aria-label="Brzi odabir rizika"><button type="button" data-risk="0.5">0,5 %</button><button type="button" data-risk="1">1 %</button><button type="button" data-risk="2">2 %</button><button type="button" data-risk="5">5 %</button></div>
+  </fieldset>
+  <fieldset class="kc-g"><legend>Trade</legend>
+   <label class="kc-f">Instrument<select name="sym"><option value="XAUUSD">Zlato (XAUUSD)</option><option value="EURUSD">EURUSD</option><option value="GBPUSD">GBPUSD</option><option value="AUDUSD">AUDUSD</option><option value="NZDUSD">NZDUSD</option><option value="USDJPY">USDJPY</option><option value="EURJPY">EURJPY</option><option value="GBPJPY">GBPJPY</option><option value="USDCHF">USDCHF</option><option value="USDCAD">USDCAD</option><option value="EURGBP">EURGBP</option><option value="US30">US30 (Dow Jones), OANDA</option><option value="NAS100">NAS100 (US100), OANDA</option><option value="OTHER">Drugo (upiši vrijednost boda)</option></select></label>
+   <label class="kc-f kc-other" hidden>Vrijednost 1 boda za 1 lot (USD)<input name="opv" inputmode="decimal" value="1" autocomplete="off"><small>Piše u specifikaciji simbola u MetaTraderu (desni klik na simbol, Specifikacija).</small></label>
+   <div class="seg wide" role="radiogroup" aria-label="Kako upisuješ stop loss"><label><input type="radio" name="slmode" value="pips" checked><span>Stop loss u pipsima</span></label><label><input type="radio" name="slmode" value="price"><span>Ulaz i stop loss cijenom</span></label></div>
+   <label class="kc-f kc-pips"><span class="kc-slu">Stop loss (pipsi)</span><input name="sl" inputmode="decimal" value="50" autocomplete="off"></label>
+   <div class="kc-row kc-price" hidden>
+    <label class="kc-f grow">Cijena ulaza<input name="entry" inputmode="decimal" autocomplete="off" placeholder="npr. 4120,50"></label>
+    <label class="kc-f grow">Stop loss<input name="slp" inputmode="decimal" autocomplete="off" placeholder="npr. 4115,50"></label>
+   </div>
+   <div class="kc-row">
+    <label class="kc-f grow">Omjer rizika i dobiti (1:x)<input name="rr" inputmode="decimal" value="2" autocomplete="off"></label>
+    <label class="kc-f grow">Broj ulaza<select name="n"><option>1</option><option>2</option><option>3</option></select></label>
+   </div>
+  </fieldset>
+ </form>
+ <div class="kc-out" id="kc-res" aria-live="polite">
+  <div class="kc-big"><span>Veličina pozicije</span><output name="o-lot">-</output>
+   <button type="button" class="kc-copy" hidden>Kopiraj lot</button></div>
+  <p class="kc-split" hidden></p>
+  <dl class="kc-list">
+   <div><dt>Riskiraš</dt><dd><output name="o-risk">-</output></dd></div>
+   <div><dt>Stvarni rizik nakon zaokruživanja</dt><dd><output name="o-real">-</output></dd></div>
+   <div><dt class="kc-pl">Vrijednost pipa za ovu poziciju</dt><dd><output name="o-pip">-</output></dd></div>
+   <div><dt>Stop loss</dt><dd><output name="o-sl">-</output></dd></div>
+   <div><dt>Take profit</dt><dd><output name="o-tp">-</output></dd></div>
+   <div><dt>Moguća dobit</dt><dd><output name="o-win">-</output></dd></div>
+  </dl>
+  <p class="kc-warn" hidden></p>
+  <details class="kc-how"><summary>Kako smo izračunali</summary><p class="kc-formula"></p></details>
+  <div class="kc-series"><b>Ako izgubiš više tradeova zaredom s ovim rizikom</b><div class="kc-ser"></div></div>
+ </div>
+ <a class="kc-bar" href="#kc-res" hidden><span>Lot</span><b>-</b><small>Detalji ↓</small></a>
+ <noscript><p class="kc-nojs">Kalkulator treba JavaScript. Ručno: lot = rizik u dolarima / (stop loss u pipsima × 10). Za zlato i EURUSD vrijedi 10 $ po pipu za 1 lot.</p></noscript>
+</div>
+<p class="kc-src">Tečajevi: Europska središnja banka, dnevno. Računa za standardne specifikacije (1 lot = 100.000 jedinica valute ili 100 unci zlata, pip na zlatu 0,10 $, indeksi po OANDA-i: US30 5 $ i NAS100 20 $ po bodu za 1 lot). Prije ulaza provjeri iznos u MetaTraderu.</p></div></section>
+<section class="g-wrap kc-text"><div class="wrap"><article class="g-art kc-art">
+<h2 id="formula">Kako se računa veličina pozicije</h2>
+<p>Formula je ista na svakom tržištu:</p>
+<div class="g-box"><b>Lot = iznos rizika / (stop loss u pipsima × vrijednost pipa za 1 lot)</b><p>Račun 1000 $, rizik 1 % = 10 $. Stop loss na zlatu 50 pipsa. Pip na zlatu za 1 lot vrijedi 10 $. Lot = 10 / (50 × 10) = 0,02.</p></div>
+<p>Ako je račun u eurima, a pip vrijedi u dolarima, kalkulator vrijednost pipa preračuna po dnevnom tečaju Europske središnje banke. Rezultat zaokružuje <strong>prema dolje</strong> na 0,01 lota, jer je bolje riskirati malo manje nego malo više. Koliko riskiraš nakon zaokruživanja, vidiš odmah ispod lota.</p>
+
+<h2 id="1-posto">Što znači 1 % rizika</h2>
+<p>Rizik od 1 % znači da te jedan trade koji udari u stop loss košta 1 % računa. Ništa više, bez obzira na to koliko je stop loss daleko. Kad je stop loss širi, lot je manji, a kad je uži, lot je veći. Iznos gubitka ostaje isti.</p>
+<div class="g-scroll"><table class="g-tab">
+<thead><tr><th>Račun</th><th>0,5 %</th><th>1 %</th><th>2 %</th><th>5 %</th></tr></thead>
+<tbody>
+<tr><td>300 €</td><td>1,50 €</td><td>3 €</td><td>6 €</td><td>15 €</td></tr>
+<tr><td>1000 €</td><td>5 €</td><td>10 €</td><td>20 €</td><td>50 €</td></tr>
+<tr><td>5000 €</td><td>25 €</td><td>50 €</td><td>100 €</td><td>250 €</td></tr>
+</tbody></table></div>
+<p>Za većinu ljudi 1 do 2 % je razuman rizik. Zašto, i što se događa s računom kod niza gubitaka, objasnili smo u vodiču o <a href="../vodici/upravljanje-rizikom/">upravljanju rizikom</a>.</p>
+
+<h2 id="pip">Koliko vrijedi pip</h2>
+<div class="g-scroll"><table class="g-tab">
+<thead><tr><th>Instrument</th><th>1 pip je pomak od</th><th>1 pip za 1 lot</th><th>1 pip za 0,01 lota</th></tr></thead>
+<tbody><tr><td>Zlato (XAUUSD)</td><td>0,1</td><td>10 USD</td><td>0,10 USD</td></tr><tr><td>EURUSD</td><td>0,0001</td><td>10 USD</td><td>0,10 USD</td></tr><tr><td>GBPUSD</td><td>0,0001</td><td>10 USD</td><td>0,10 USD</td></tr><tr><td>AUDUSD</td><td>0,0001</td><td>10 USD</td><td>0,10 USD</td></tr><tr><td>NZDUSD</td><td>0,0001</td><td>10 USD</td><td>0,10 USD</td></tr><tr><td>USDJPY</td><td>0,01</td><td>1000 JPY</td><td>10 JPY</td></tr><tr><td>EURJPY</td><td>0,01</td><td>1000 JPY</td><td>10 JPY</td></tr><tr><td>GBPJPY</td><td>0,01</td><td>1000 JPY</td><td>10 JPY</td></tr><tr><td>USDCHF</td><td>0,0001</td><td>10 CHF</td><td>0,10 CHF</td></tr><tr><td>USDCAD</td><td>0,0001</td><td>10 CAD</td><td>0,10 CAD</td></tr><tr><td>EURGBP</td><td>0,0001</td><td>10 GBP</td><td>0,10 GBP</td></tr></tbody></table></div>
+<h3>Indeksi: US30 i NAS100</h3>
+<p>Kod indeksa se umjesto pipsa broje bodovi, a vrijednost boda različita je kod svakog brokera. Kalkulator koristi OANDA-ine specifikacije za Europu: kod <strong>US30</strong> 1 lot vrijedi 5 $ po bodu, a najmanji lot je 0,002. Kod <strong>NAS100</strong> (kod OANDA-e US100) 1 lot vrijedi 20 $ po bodu, a najmanji lot je 0,001. Ako je tvoj broker drukčiji, odaberi „Drugo“ i upiši vrijednost boda iz specifikacije simbola u MetaTraderu.</p>
+<p>Kod parova gdje dolar nije druga valuta (JPY, CHF, CAD, GBP) vrijednost pipa u dolarima mijenja se s tečajem, zato je kalkulator preračunava svaki dan. Više o pipsima i lotovima u vodiču <a href="../vodici/pip-i-lot/">pip i lot</a>.</p>
+
+<h2 id="vise-ulaza">Više ulaza i take profit</h2>
+<p>Kad ulaziš u istu zonu dva ili tri puta, ukupni rizik se dijeli na sve ulaze. Kalkulator ukupni lot podijeli i pokaže koliki lot ide na svaki ulaz, opet zaokružen prema dolje. Take profit računa iz omjera rizika i dobiti: uz omjer 1:2 i stop loss od 50 pipsa cilj je 100 pipsa od ulaza.</p>
+
+<section class="g-faq" aria-labelledby="kc-faq-h"><h2 id="kc-faq-h">Česta pitanja o kalkulatoru pozicije</h2><details class="qa"><summary>Kako izračunati veličinu pozicije?</summary><p>Podijeli iznos koji riskiraš s udaljenošću stop lossa u pipsima i s vrijednošću jednog pipa za 1 lot. Primjer: 10 $ rizika / (50 pipsa × 10 $) = 0,02 lota. Kalkulator iznad to radi umjesto tebe, i za račun u eurima.</p></details><details class="qa"><summary>Što znači 1 % rizika?</summary><p>Ako trade udari u stop loss, izgubiš 1 % računa. Na računu od 1000 € to je 10 €. Lot se namješta tako da gubitak na stop lossu bude točno taj iznos, bez obzira na to koliko je stop loss udaljen.</p></details><details class="qa"><summary>Koliki lot za 1000 eura?</summary><p>Ovisi o stop lossu. Uz rizik od 1 % (10 €) i stop loss od 50 pipsa na zlatu to je oko 0,02 lota. Uz stop loss od 25 pipsa bilo bi 0,04 lota. Lot se uvijek računa iz rizika i stop lossa, a ne iz veličine računa.</p></details><details class="qa"><summary>Koliko vrijedi pip na zlatu?</summary><p>Kod većine brokera 1 pip na zlatu je pomak od 0,10 $, a 1 lot je 100 unci, pa pip vrijedi 10 $ po lotu, odnosno 0,10 $ uz 0,01 lota. Neki brokeri broje drukčije, zato u MetaTraderu provjeri specifikaciju simbola.</p></details><details class="qa"><summary>Zašto mi kalkulator kaže da je lot premali?</summary><p>Najmanji lot kod većine brokera je 0,01. Ako je stop loss jako širok, a račun mali, ni 0,01 ne stane u tvoj rizik. Tad je bolje suziti stop loss na smislenije mjesto ili preskočiti trade nego povećati rizik.</p></details><details class="qa"><summary>Je li ovaj kalkulator točan za mog brokera?</summary><p>Računa po standardnim specifikacijama (1 lot = 100.000 jedinica valute ili 100 unci zlata), za indekse po OANDA-inim specifikacijama, i po dnevnom tečaju Europske središnje banke. Kod većine brokera rezultat je isti, ali u MetaTraderu uvijek provjeri iznos prije ulaza.</p></details></section>
+<p class="g-risk">Kalkulator je pomoć pri izračunu, a ne financijski savjet. Trading CFD-ovima nosi visok rizik gubitka novca zbog financijske poluge. Uplati samo onoliko koliko si spreman izgubiti.</p>
+</article></div></section>
+
+<section class="sec help">
+  <div class="wrap help-in rv">
+    <div><h2>Znaš koliki lot. Sad trebaš dobar ulaz.</h2><p class="sub">U free trialu pet radnih dana dobivaš naše trade ideje na zlatu, s ulazom, stop lossom i ciljem. Lot izračunaš ovdje.</p></div>
+    <div class="ctas left"><a class="btn gold" href="https://t.me/+A08JT_qS7dE4ZDg0" target="_blank" rel="noopener">Probaj besplatno<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a><a class="btn glass" href="../vodici/">Vodiči</a></div>
+  </div>
+</section>
+</main>
+<footer class="ft"><div class="wrap">
+  <div class="ft-top">
+    <a class="ft-brand" href="../" aria-label="Uspon Elite, početna"><img src="../img/logo-full-360.png" alt="Uspon Elite" width="158" height="180" loading="lazy"></a>
+    <div class="ft-cols">
+      <div><h4>Zajednica</h4><a href="../tko-smo/">Tko smo mi</a><a href="../tko-smo/#osnivaci">Osnivači</a><a href="../iznutra/#zajednica">Zajednica</a><a href="../recenzije/">Recenzije</a></div>
+      <div><h4>Iznutra</h4><a href="../iznutra/#live">Live sesije</a><a href="../edukacija/">Edukacija</a><a href="../trade-ideje/">Trade ideje</a><a href="../automatizacije/">Copy trading</a></div>
+      <div><h4>Kreni</h4><a href="../free-trial/">Free trial</a><a href="../pristup/">Kako ući</a><a href="../zero-to-trader/">Zero to Trader</a><a href="../vodici/">Vodiči</a><a href="../kalkulator-pozicije/">Kalkulator pozicije</a><a href="../pitanja/">Pitanja</a></div>
+      <div><h4>Prati nas</h4><a href="https://instagram.com/itssmaarko" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@itssmaarko" target="_blank" rel="noopener">TikTok</a><a href="https://t.me/Markocikvar" target="_blank" rel="noopener">Telegram</a><a href="https://portal.usponelite.com" target="_blank" rel="noopener">Prijava u portal</a></div>
+    </div>
+  </div>
+  <p class="ft-risk">Trading CFD-ovima nosi visok rizik gubitka novca zbog financijske poluge. Uplati samo onoliko koliko si spreman izgubiti.</p>
+  <p class="ft-legal">Uspon Elite je edukacijska zajednica i nije broker niti investicijski savjetnik. Ništa na ovoj stranici nije financijski savjet. Prošli rezultati ne jamče buduće.</p>
+  <p class="ft-legal">© 2026 Uspon Elite · <a href="../uvjeti/">Uvjeti korištenja</a> · <a href="../privatnost/">Privatnost</a></p>
+</div></footer>
+<script src="../d4.js" defer></script>
+<script src="../kalkulator.js" defer></script>
+</body></html>
