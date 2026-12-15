@@ -939,3 +939,33 @@ a.mcard:hover,.mh:hover{background:rgba(255,255,255,.08);border-color:rgba(212,1
 .money .logos2 .bw{width:40%;height:auto}
 .money .logos2 span{font-size:40px;font-weight:300;color:rgba(232,197,90,.8)}
 .dq a{color:rgb(var(--acc));text-decoration:underline;text-underline-offset:3px}
+
+/* 16. 12.: isto premium na svakom ekranu */
+/* mobitel položeno i niski ekrani: gumbi moraju stati na prvi ekran */
+@media (orientation:landscape) and (max-height:540px){
+  .hero{padding:76px 0 32px}
+  .hero-t>.crest{display:none}
+  h1{font-size:clamp(34px,6vw,48px)}
+  .phero h1,.ztt-in h1,.legal h1{font-size:clamp(34px,5.4vw,48px)}
+  .lead{margin-top:8px;font-size:15px}
+  .ztt-hero{padding-top:96px}
+  .nav-in{height:52px}
+  .brand .bw{height:28px}.brand .bm{width:24px}
+  .hero{padding-top:84px}
+}
+/* veliki monitori: sve proporcionalno veće, da ne ostane sitno u sredini */
+@media (min-width:1800px){html{zoom:1.12}}
+@media (min-width:2200px){html{zoom:1.32}}
+@media (min-width:3000px){html{zoom:1.7}}
+/* tablet i položeni mobitel (600-900 px): tri stupca ostaju, ne razvučeni mobitel */
+@media (min-width:600px) and (max-width:900px){
+  .gl{grid-template-columns:repeat(3,1fr);gap:12px}
+  .gl .g b{font-size:clamp(32px,5vw,44px)}
+  .gl .g span{font-size:15px}
+  .fds{grid-template-columns:repeat(3,1fr);gap:16px}
+  .fds .fd-ph{aspect-ratio:4/5}
+  .fds .fd p{font-size:15px}
+  .who-ph.who-logo{aspect-ratio:auto;padding:8px 0}
+  .who-ph.who-logo img{width:min(260px,50%)}
+}
+@media (max-width:599px){.who-ph.who-logo img{width:min(220px,60%)}.who-ph.who-logo{aspect-ratio:auto}}
