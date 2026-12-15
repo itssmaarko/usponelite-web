@@ -17,6 +17,24 @@ Trading CFD-ovima nosi visok rizik gubitka novca. Uspon Elite je edukacijska zaj
 - [Česta pitanja o Uspon Eliteu i tradingu](https://usponelite.com/pitanja/): Koliko košta, koliko novca treba za početak, je li novac siguran i kako radi free trial: odgovori na najčešća pitanja prije ulaska.
 - [Kako se učlaniti](https://usponelite.com/pristup/): Kako ući u Uspon Elite: račun kod brokera, depozit, portal i grupe, korak po korak s videima.
 
+## Vodiči za trading
+
+- [Kako početi s tradingom od nule](https://usponelite.com/vodici/kako-poceti-trading/): Što ti stvarno treba za prvi trade, koliko novca, kojim redom učiti i koje greške skupo koštaju. Vodič za potpune početnike, na hrvatskom.
+- [Što je forex i kako radi](https://usponelite.com/vodici/sto-je-forex/): Forex jednostavno: valutni parovi, kad je tržište otvoreno, što su spread i poluga i po čemu se forex razlikuje od dionica i kripta.
+- [Trading zlata (XAUUSD) za početnike](https://usponelite.com/vodici/trading-zlata/): Zašto trejdamo zlato, kako se kreće XAUUSD, koji su najbolji sati, koliko vrijedi pip i kako izgleda naš postupak od analize do ulaza.
+- [Demo ili pravi račun: kada prijeći na stvarni novac](https://usponelite.com/vodici/demo-ili-pravi-racun/): Čemu služi demo račun, koliko dugo ostati na njemu, kako znati da si spreman za pravi novac i zašto se prvi tjedni na pravom računu osjećaju drukčije.
+- [Što je pip i lot, i koliki lot uzeti](https://usponelite.com/vodici/pip-i-lot/): Kako se broje pipsi na zlatu i forexu, koliko vrijedi 0,01 lota i kako izračunati veličinu pozicije prema riziku. S kalkulatorom.
+- [Stop loss, take profit i koliko riskirati](https://usponelite.com/vodici/upravljanje-rizikom/): Koliki rizik po tradeu, kamo staviti stop loss i take profit, što je omjer rizika i dobiti i zašto te upravo to drži u igri kad dođu loši tjedni.
+- [Kako čitati graf i japanske svijeće](https://usponelite.com/vodici/japanske-svijece/): Što pokazuje svaka svijeća, što su sjene i tijelo, koji vremenski okvir gledati i koje svijeće stvarno nešto govore. Na primjerima, na hrvatskom.
+- [Support, resistance i zone ponude i potražnje](https://usponelite.com/vodici/support-resistance/): Što su support i resistance, zašto je zona bolja od linije, kako ih nacrtati na zlatu, što je proboj, a što lažni proboj, i kako iz toga planirati trade.
+- [Struktura tržišta: trend, BOS i CHoCH](https://usponelite.com/vodici/struktura-trzista/): Kako prepoznati trend preko viših vrhova i viših dna, što je proboj strukture (BOS), što je promjena karaktera (CHoCH) i kako to koristiti za smjer tradea.
+- [Likvidnost i smart money: gdje stoje tuđi stop lossovi](https://usponelite.com/vodici/likvidnost/): Što je likvidnost na grafu, zašto cijena ide do jednakih vrhova i dna, što je uzimanje likvidnosti (sweep) i kako ga koristimo za ulaz na zlatu.
+- [Order block i FVG: odakle je krenuo veliki novac](https://usponelite.com/vodici/order-block-fvg/): Što je order block, kako ga označiti, što je fair value gap (FVG), kad je dobar, a kad ga preskačemo, i kako izgleda ulaz iz takve zone na zlatu.
+- [MetaTrader 5 za početnike](https://usponelite.com/vodici/metatrader-5/): Kako instalirati MetaTrader 5, otvoriti demo račun, dodati zlato, otvoriti trade sa stop lossom i take profitom i koje greške u aplikaciji najviše koštaju.
+- [TradingView za početnike](https://usponelite.com/vodici/tradingview/): Kako otvoriti besplatni TradingView račun, postaviti graf zlata, koristiti vremenske okvire, crtati zone i spremiti predložak. Bez gomile indikatora.
+- [Psihologija tradinga: FOMO, osveta i previše tradeova](https://usponelite.com/vodici/psihologija-tradinga/): Zašto ljudi gube i s dobrom strategijom: FOMO, osvetnički trade, previše tradeova i pomicanje stop lossa. Kako ih prepoznati i pravila koja pomažu.
+- [Copy trading: što je i na što paziti](https://usponelite.com/vodici/copy-trading/): Kako radi copy trading i kopiranje trade ideja, tko drži tvoj novac, kako se dijeli zarada, koji su rizici i koja pitanja postaviti prije spajanja.
+
 ## Ostalo
 
 - [Akademija Zero to Trader](https://akademija.usponelite.com/): pristup lekcijama
