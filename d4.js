@@ -31,6 +31,9 @@
   if (!wall) return;
   const tiles = [...wall.querySelectorAll('.tile')], vids = tiles.map(t => t.querySelector('video'));
   const n = tiles.length;
+  // Safari sakrije poster čim krene play(), a prvi kadar još nije stigao: slika ostaje ispod dok video ne krene
+  tiles.forEach((t, i) => { const v = vids[i]; if (v.poster) t.style.backgroundImage = `url("${v.poster}")`;
+    const on = () => t.classList.add('on'); v.addEventListener('playing', on); v.addEventListener('timeupdate', on, { once: true }); });
   let off = 0, vel = 0, dragging = false, lastX = 0, hover = false, inView = true;
   const speed = reduce ? 0 : 22; // px u sekundi
   wall.addEventListener('pointerdown', e => { dragging = true; lastX = e.clientX; vel = 0; wall.classList.add('drag'); wall.setPointerCapture(e.pointerId); });
@@ -40,7 +43,9 @@
   wall.addEventListener('pointerenter', () => hover = true); wall.addEventListener('pointerleave', () => hover = false);
   let last = performance.now(), running = false, tw = 0, half = 0;
   const measure = () => { tw = tiles[0].offsetWidth; half = wall.offsetWidth / 2; };
-  measure(); addEventListener('resize', measure, { passive: true });
+  measure(); addEventListener('resize', measure, { passive: true }); addEventListener('load', measure);
+  // Safari zna pokrenuti skriptu prije nego primijeni CSS: širina se mjeri ponovno čim se pločica ili zid promijene
+  if (window.ResizeObserver) { const ro = new ResizeObserver(measure); ro.observe(tiles[0]); ro.observe(wall); }
   const start = () => { if (running) return; running = true; last = performance.now(); requestAnimationFrame(frame); };
   new IntersectionObserver(es => { inView = es[0].isIntersecting; if (inView) start(); else vids.forEach(v => v.pause()); }).observe(wall);
   const frame = now => {
