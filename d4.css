@@ -1151,3 +1151,4 @@ a.mcard:hover,.mh:hover{background:rgba(255,255,255,.08);border-color:rgba(212,1
   .kc-row.inl .seg span{min-width:48px;padding:10px}
   .kc-list dd{font-size:14px}
 }
+.st-note{margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--ink2)}
