@@ -20,9 +20,15 @@
   setTimeout(() => rv.forEach(el => el.classList.add('in')), 3000);
 
   document.querySelectorAll('[data-count]').forEach(el => {
-    const end = +el.dataset.count; if (reduce) return;
+    // Broj ljudi uživo s portala (free trial + Community chat + Davorov VIP, keš 10 min); bez odgovora ostaje upisani broj
+    let done = false;
+    if (el.dataset.live) fetch(el.dataset.live, { mode: 'cors' }).then(r => r.ok ? r.json() : null).then(j => {
+      if (!j || !Number.isInteger(j.count) || j.count <= 0) return;
+      el.dataset.count = j.count; if (done || reduce) el.textContent = j.count;
+    }).catch(() => {});
+    if (reduce) return;
     const t0 = performance.now(), d = 1600;
-    const step = now => { const p = Math.min(1, (now - t0) / d); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); };
+    const step = now => { const p = Math.min(1, (now - t0) / d); el.textContent = Math.round(+el.dataset.count * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); else done = true; };
     requestAnimationFrame(step);
   });
 
