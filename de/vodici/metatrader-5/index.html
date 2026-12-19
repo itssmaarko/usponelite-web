@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MetaTrader 5 für Anfänger: so eröffnest du deinen ersten Trade · Uspon Elite</title>
+<link rel="alternate" hreflang="hr" href="https://usponelite.com/vodici/metatrader-5/">
+<link rel="alternate" hreflang="en" href="https://usponelite.com/en/vodici/metatrader-5/">
+<link rel="alternate" hreflang="de" href="https://usponelite.com/de/vodici/metatrader-5/">
+<link rel="alternate" hreflang="x-default" href="https://usponelite.com/vodici/metatrader-5/">
+<meta name="description" content="MetaTrader 5 Anleitung: wie du MT5 installierst, ein Demokonto eröffnest, Gold hinzufügst, einen Trade mit Stop-Loss und Take-Profit eröffnest und welche Fehler in der App am meisten kosten.">
+<link rel="canonical" href="https://usponelite.com/de/vodici/metatrader-5/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Uspon Elite"><meta property="og:locale" content="de_DE">
+<meta property="og:title" content="MetaTrader 5 für Anfänger: so eröffnest du deinen ersten Trade · Uspon Elite"><meta property="og:description" content="MetaTrader 5 Anleitung: wie du MT5 installierst, ein Demokonto eröffnest, Gold hinzufügst, einen Trade mit Stop-Loss und Take-Profit eröffnest und welche Fehler in der App am meisten kosten."><meta property="og:url" content="https://usponelite.com/de/vodici/metatrader-5/">
+<meta property="og:image" content="https://usponelite.com/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://usponelite.com/img/og.jpg">
+<link rel="apple-touch-icon" href="../../../img/mark.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "MetaTrader 5 za početnike", "description": "Kako instalirati MetaTrader 5, otvoriti demo račun, dodati zlato, otvoriti trade sa stop lossom i take profitom i koje greške u aplikaciji najviše koštaju.", "inLanguage": "hr", "image": "https://usponelite.com/img/og.jpg", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": "https://usponelite.com/vodici/metatrader-5/", "wordCount": 573, "author": {"@type": "Organization", "name": "Uspon Elite", "url": "https://usponelite.com/"}, "publisher": {"@type": "Organization", "name": "Uspon Elite", "logo": {"@type": "ImageObject", "url": "https://usponelite.com/img/mark.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Početna", "item": "https://usponelite.com/"}, {"@type": "ListItem", "position": 2, "name": "Vodiči", "item": "https://usponelite.com/vodici/"}, {"@type": "ListItem", "position": 3, "name": "MetaTrader 5 za početnike", "item": "https://usponelite.com/vodici/metatrader-5/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Je li MetaTrader 5 besplatan?", "acceptedAnswer": {"@type": "Answer", "text": "Da. Aplikacija je besplatna za mobitel i računalo. Novac je kod brokera, a MetaTrader je samo prozor preko kojeg trejdaš na tom računu."}}, {"@type": "Question", "name": "Što je razlika između MetaTradera 4 i 5?", "acceptedAnswer": {"@type": "Answer", "text": "Oba služe za istu stvar. MetaTrader 5 je noviji, ima više vremenskih okvira i vrsta naloga, a većina brokera danas nudi njega. Mi koristimo MetaTrader 5."}}, {"@type": "Question", "name": "Zašto ne mogu naći zlato (XAUUSD) u MetaTraderu?", "acceptedAnswer": {"@type": "Answer", "text": "Kod nekih brokera zlato ima drukčiji naziv, na primjer GOLD ili XAUUSD s nastavkom (XAUUSD.m, XAUUSDs). U pretrazi simbola upiši samo XAU ili GOLD i dodaj ono što broker nudi."}}, {"@type": "Question", "name": "Mogu li trejdati samo s mobitela?", "acceptedAnswer": {"@type": "Answer", "text": "Možeš, i mnogi tako rade. Analizu je ipak lakše raditi na većem ekranu, u TradingViewu, a MetaTrader na mobitelu koristiti za ulaz i praćenje tradea."}}]}]}</script>
+<meta name="theme-color" content="#05060A">
+<link rel="icon" href="../../../img/mark.png">
+<link rel="preload" href="../../../fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../d4.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<div class="sky" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div></div>
+<header class="nav" id="nav"><div class="wrap nav-in">
+  <a class="brand" href="../../" aria-label="Uspon Elite, Startseite"><img class="bl" src="../../../img/logo-full-360.png" alt="" width="158" height="180"><span class="bt">Uspon Elite</span></a>
+  <nav class="links" aria-label="Hauptmenü"><a href="../../tko-smo/">Über uns</a><div class="dd"><a href="../../iznutra/">Einblicke<svg class="car" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></a><div class="dd-m"><div class="dd-in"><a href="../../iznutra/#live"><b>Live-Sessions</b><span>Kay tradet Gold live, Mo-Do 14-16 Uhr</span></a><a href="../../edukacija/"><b>Kurse</b><span>6 Kurse und 7 PDF-Guides</span></a><a href="../../trade-ideje/"><b>Trade-Ideen</b><span>Gold Momentum, Swing Gold, Uspon Elite Trading</span></a><a href="../../automatizacije/"><b>Copy Trading</b><span>Uspon Elite AI und WS Gold</span></a><a href="../../iznutra/#zajednica"><b>Community</b><span>Community-Chat und Live-Events</span></a><a href="../../iznutra/#portal"><b>Portal</b><span>Alles an einem Ort</span></a></div></div></div><a href="../../zero-to-trader/">Zero to Trader</a><a href="../../free-trial/">Free Trial</a><a href="../../recenzije/">Erfahrungen</a><a href="../../vodici/" aria-current="page">Guides</a><a href="../../pitanja/">Fragen</a></nav>
+  <div class="nav-r">
+    <div class="lang" role="group" aria-label="Sprache"><a href="../../../vodici/metatrader-5/" lang="hr" title="Hrvatski"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="10" fill="#FF0000"/><rect y="10" width="60" height="10" fill="#fff"/><rect y="20" width="60" height="10" fill="#171796"/><clipPath id="hrs1"><path d="M26 9h8v7a4 4 0 0 1-8 0z"/></clipPath><rect x="26.0" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><rect x="27.6" y="6.4" width="1.6" height="2.4" rx=".3" fill="#0093DD"/><rect x="29.2" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><rect x="30.8" y="6.4" width="1.6" height="2.4" rx=".3" fill="#0093DD"/><rect x="32.4" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><g clip-path="url(#hrs1)"><rect x="26" y="9" width="8" height="11" fill="#fff"/><rect x="26.0" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="9.0" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="9.0" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="26.0" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="27.6" y="10.6" width="1.6" height="1.6" fill="#FF0000"/><rect x="29.2" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="30.8" y="10.6" width="1.6" height="1.6" fill="#FF0000"/><rect x="32.4" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="26.0" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="12.2" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="12.2" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="26.0" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="27.6" y="13.8" width="1.6" height="1.6" fill="#FF0000"/><rect x="29.2" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="30.8" y="13.8" width="1.6" height="1.6" fill="#FF0000"/><rect x="32.4" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="26.0" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="15.4" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="15.4" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="26" y="17" width="8" height="3" fill="#FF0000" opacity="0"/></g><path d="M26 9h8v7a4 4 0 0 1-8 0z" fill="none" stroke="#FF0000" stroke-width=".5"/></svg><span>HR</span></a><a href="../../../en/vodici/metatrader-5/" lang="en" title="English"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="gbs1"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="gbt1"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#gbs1)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#gbt1)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></svg><span>EN</span></a><a href="../../../de/vodici/metatrader-5/" lang="de" title="Deutsch" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="10"/><rect y="10" width="60" height="10" fill="#DD0000"/><rect y="20" width="60" height="10" fill="#FFCE00"/></svg><span>DE</span></a></div>
+    <a class="login" href="https://portal.usponelite.com" target="_blank" rel="noopener">Login</a>
+    <a class="btn gold sm" href="https://t.me/+A08JT_qS7dE4ZDg0" target="_blank" rel="noopener">Kostenlos testen</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menü"><span></span><span></span></button>
+  </div>
+</div>
+<div class="mnav wrap" id="mnav" hidden>
+  <div class="mgrid">
+    <a class="mcard" href="../../tko-smo/"><b>Über uns</b><span>Geschichte, Gründer und Ziele</span></a>
+    <div class="mcard big">
+      <a class="mh" href="../../iznutra/"><b>So sieht's drinnen aus</b><span>Alles, was du als Mitglied bekommst</span></a>
+      <div class="msub"><a href="../../iznutra/#live">Live-Sessions</a><a href="../../edukacija/">Kurse</a><a href="../../trade-ideje/">Trade-Ideen</a><a href="../../automatizacije/">Copy Trading</a><a href="../../iznutra/#zajednica">Community</a><a href="../../iznutra/#portal">Portal</a></div>
+    </div>
+    <a class="mcard" href="../../zero-to-trader/"><b>Zero to Trader</b><span>Akademie für 60 USD</span></a><a class="mcard" href="../../free-trial/"><b>Free Trial</b><span>5 Tage kostenlos</span></a><a class="mcard" href="../../recenzije/"><b>Erfahrungen</b><span>Was Mitglieder sagen</span></a><a class="mcard" href="../../vodici/"><b>Guides</b><span>Kostenlos, auf Kroatisch</span></a><a class="mcard" href="../../pitanja/"><b>Fragen</b><span>Bevor du einsteigst</span></a>
+  </div>
+  <div class="mact"><a class="btn gold" href="../../pristup/">So kommst du rein<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a><a class="btn glass" href="https://portal.usponelite.com" target="_blank" rel="noopener">Portal-Login</a></div>
+  <div class="lang" role="group" aria-label="Sprache"><a href="../../../vodici/metatrader-5/" lang="hr" title="Hrvatski"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="10" fill="#FF0000"/><rect y="10" width="60" height="10" fill="#fff"/><rect y="20" width="60" height="10" fill="#171796"/><clipPath id="hrs2"><path d="M26 9h8v7a4 4 0 0 1-8 0z"/></clipPath><rect x="26.0" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><rect x="27.6" y="6.4" width="1.6" height="2.4" rx=".3" fill="#0093DD"/><rect x="29.2" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><rect x="30.8" y="6.4" width="1.6" height="2.4" rx=".3" fill="#0093DD"/><rect x="32.4" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><g clip-path="url(#hrs2)"><rect x="26" y="9" width="8" height="11" fill="#fff"/><rect x="26.0" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="9.0" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="9.0" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="26.0" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="27.6" y="10.6" width="1.6" height="1.6" fill="#FF0000"/><rect x="29.2" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="30.8" y="10.6" width="1.6" height="1.6" fill="#FF0000"/><rect x="32.4" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="26.0" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="12.2" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="12.2" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="26.0" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="27.6" y="13.8" width="1.6" height="1.6" fill="#FF0000"/><rect x="29.2" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="30.8" y="13.8" width="1.6" height="1.6" fill="#FF0000"/><rect x="32.4" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="26.0" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="15.4" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="15.4" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="26" y="17" width="8" height="3" fill="#FF0000" opacity="0"/></g><path d="M26 9h8v7a4 4 0 0 1-8 0z" fill="none" stroke="#FF0000" stroke-width=".5"/></svg><span>HR</span></a><a href="../../../en/vodici/metatrader-5/" lang="en" title="English"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="gbs2"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="gbt2"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#gbs2)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#gbt2)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></svg><span>EN</span></a><a href="../../../de/vodici/metatrader-5/" lang="de" title="Deutsch" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="10"/><rect y="10" width="60" height="10" fill="#DD0000"/><rect y="20" width="60" height="10" fill="#FFCE00"/></svg><span>DE</span></a></div>
+</div></header>
+<main id="main">
+<section class="sec g-hero" id="top"><div class="wrap">
+  <nav class="crumbs" aria-label="Navigationspfad"><a href="../../">Startseite</a><span aria-hidden="true">/</span><a href="../">Guides</a></nav>
+  <h1>MetaTrader 5 für Anfänger</h1>
+  <p class="lead">MetaTrader 5 ist die App, über die du Trades eröffnest und schließt. Die ersten zehn Minuten sieht sie verwirrend aus, danach brauchst du nur noch vier Bildschirme.</p>
+  <p class="g-meta"><span>4 Min. Lesezeit</span><span>Uspon Elite</span><span>Aktualisiert am 16.12.2026</span></p>
+</div></section>
+<section class="g-wrap"><div class="wrap g-body">
+  <article class="g-art">
+    <details class="toc-m"><summary>Inhalt</summary><ol><li><a href="#sto-je">Was ist MetaTrader 5?</a></li><li><a href="#demo">Erster Schritt: Demokonto</a></li><li><a href="#ekrani">Die vier Bildschirme, die du brauchst</a></li><li><a href="#trade">So eröffnest du einen Trade, Schritt für Schritt</a></li><li><a href="#upravljanje">Einen offenen Trade managen</a></li><li><a href="#greske">Fehler in der App, die wir alle gemacht haben</a></li></ol></details>
+    <h2 id="sto-je">Was ist MetaTrader 5?</h2>
+<p>MetaTrader 5 (MT5) ist eine Trading-Plattform. Sie hält dein Geld nicht und entscheidet nichts für dich. Sie ist nur die Verbindung zwischen dir und dem Broker: Darüber schickst du Orders, siehst offene Trades und deinen Verlauf.</p>
+<p>Es gibt sie für iPhone, Android, Windows und Mac. Am meisten wird sie auf dem Handy genutzt, weil du einen Trade mit zwei Klicks eröffnest. Die Analyse machen wir in <a href="../tradingview/">TradingView</a>, MT5 nutzen wir für den Einstieg selbst.</p>
+
+<h2 id="demo">Erster Schritt: Demokonto</h2>
+<p>Bevor du echtes Geld einsetzt, eröffne ein Demokonto. Alles funktioniert gleich, die Kurse sind echt, nur das Geld nicht. Dort kannst du dich ruhig bei der Lotgröße vertun, den Stop-Loss falsch setzen und schauen, was passiert.</p>
+<ol>
+<li>Installiere MetaTrader 5 aus dem App Store oder von Google Play.</li>
+<li>Öffne die Einstellungen, dann <strong>Neues Konto</strong>, und gib in der Suche den Namen deines Brokers ein.</li>
+<li>Wähle den Demo-Server des Brokers und <strong>eröffne ein Demokonto</strong>. Gib den Betrag ein, den du wirklich haben wirst, nicht 100.000 $, damit du dich an echte Zahlen gewöhnst.</li>
+<li>Die App meldet dich automatisch an. Speicher deine Zugangsdaten, die brauchst du am Computer.</li>
+</ol>
+<p>Wie lange du auf dem Demokonto bleiben und wann du auf ein Live-Konto wechseln solltest, steht in einem eigenen Guide: <a href="../demo-ili-pravi-racun/">Demokonto oder Echtgeld</a>.</p>
+
+<h2 id="ekrani">Die vier Bildschirme, die du brauchst</h2>
+<div class="g-scroll"><table class="g-tab">
+<thead><tr><th>Bildschirm</th><th>Was du dort machst</th></tr></thead>
+<tbody>
+<tr><td>Kurse (Quotes)</td><td>Liste der Märkte mit aktuellen Kursen; hier fügst du Gold hinzu</td></tr>
+<tr><td>Chart</td><td>Chart des ausgewählten Markts, deine offenen Trades siehst du dort als Linien</td></tr>
+<tr><td>Handel (Trade)</td><td>offene Trades, Kontostand, aktuelles Plus oder Minus</td></tr>
+<tr><td>Verlauf (History)</td><td>geschlossene Trades, für dein Journal und deine Auswertung</td></tr>
+</tbody></table></div>
+<p>Gold fügst du unter Kurse hinzu: Plus oben rechts, dann gibst du in der Suche <strong>XAU</strong> oder <strong>GOLD</strong> ein. Bei manchen Brokern hat der Name eine Endung, zum Beispiel XAUUSD.m. Das ist dasselbe Gold, nur ein anderer Kontotyp.</p>
+
+<h2 id="trade">So eröffnest du einen Trade, Schritt für Schritt</h2>
+<ol>
+<li>Tippe unter Kurse auf XAUUSD und wähle <strong>Handel</strong> (oder Neue Order).</li>
+<li>Typ: <strong>Markt-Ausführung</strong>, wenn du sofort einsteigst. Wenn du einsteigen willst, sobald der Kurs ein bestimmtes Level erreicht, wähle eine Limit-Order (Buy Limit oder Sell Limit).</li>
+<li><strong>Volumen</strong> ist die Lotgröße. Trag sie aus deiner Risikoberechnung ein, nie nach Gefühl. Den Rechner findest du im Guide zu <a href="../pip-i-lot/">Pip und Lot</a>.</li>
+<li><strong>Stop Loss</strong> und <strong>Take Profit</strong> trägst du als Kurse ein, bevor du klickst.</li>
+<li>Klick auf <strong>Sell</strong> oder <strong>Buy</strong>. Der Trade erscheint unter Handel.</li>
+</ol>
+<div class="g-box warn"><b>Vor jedem Klick: Volumen checken</b><p>MetaTrader merkt sich die letzte Lotgröße, die du eingegeben hast. Viele haben 1,00 statt 0,10 eröffnet, weil sie nicht auf dieses Feld geschaut haben, und zehnmal mehr verloren als geplant.</p></div>
+
+<h2 id="upravljanje">Einen offenen Trade managen</h2>
+<ul>
+<li><strong>Ändern:</strong> Halte unter Handel den Trade gedrückt und wähle Ändern. Dort verschiebst du Stop-Loss und Take-Profit.</li>
+<li><strong>Stop-Loss auf Einstand (Break-even):</strong> Wenn der Trade genug im Plus ist, ziehen viele den Stop-Loss auf den Einstiegskurs. Dann kann der Trade nicht mehr im Minus enden, aber der Kurs kann dich früher rauswerfen.</li>
+<li><strong>Teilschließung:</strong> Beim Schließen kannst du ein kleineres Volumen als das gesamte eingeben und nur einen Teil der Position schließen.</li>
+<li><strong>Schließen:</strong> Halte den Trade gedrückt und wähle Schließen. Am Computer ist das das Kreuz in der Zeile des Trades.</li>
+</ul>
+
+<h2 id="greske">Fehler in der App, die wir alle gemacht haben</h2>
+<h3>Buy statt Sell</h3>
+<p>Die Buttons liegen direkt nebeneinander. Wenn du es eilig hast, drückst du schnell den falschen. Sag dir vor dem Klick die Richtung laut vor.</p>
+<h3>Stop-Loss auf der falschen Seite</h3>
+<p>Beim Buy muss der Stop-Loss unter dem Kurs liegen, beim Sell darüber. MetaTrader warnt dich zwar, aber erst, wenn du schon denkst, alles ist eingestellt.</p>
+<h3>Vergessene Limit-Order</h3>
+<p>Ein Buy Limit, das du gestern gesetzt und vergessen hast, kann heute ausgelöst werden, während du nicht hinschaust. Schau am Ende des Tages in den Tab mit den Pending Orders.</p>
+<h3>Auf dem falschen Konto traden</h3>
+<p>Wenn du ein Demo- und ein Live-Konto hast, steht oben in der App immer, auf welchem du gerade bist. Check das vor dem ersten Trade des Tages.</p>
+    <section class="g-faq" aria-labelledby="g-faq-h"><h2 id="g-faq-h">Fragen, die wir oft bekommen</h2><details class="qa"><summary>Ist MetaTrader 5 kostenlos?</summary><p>Ja. Die App ist für Handy und Computer kostenlos. Das Geld liegt beim Broker, und MetaTrader ist nur das Fenster, über das du auf diesem Konto tradest.</p></details><details class="qa"><summary>Was ist der Unterschied zwischen MetaTrader 4 und 5?</summary><p>Beide sind für dasselbe da. MetaTrader 5 ist neuer, hat mehr Timeframes und Ordertypen, und die meisten Broker bieten heute MT5 an. Wir nutzen MetaTrader 5.</p></details><details class="qa"><summary>Warum finde ich Gold (XAUUSD) nicht in MetaTrader?</summary><p>Bei manchen Brokern hat Gold einen anderen Namen, zum Beispiel GOLD oder XAUUSD mit Endung (XAUUSD.m, XAUUSDs). Gib in der Symbolsuche nur XAU oder GOLD ein und füg das hinzu, was dein Broker anbietet.</p></details><details class="qa"><summary>Kann ich nur mit dem Handy traden?</summary><p>Ja, und viele machen das so. Die Analyse ist auf einem größeren Bildschirm in TradingView aber einfacher, und MetaTrader auf dem Handy nutzt du dann für den Einstieg und um den Trade zu verfolgen.</p></details></section>
+    <p class="g-risk">Das ist Bildung, keine Finanzberatung. Der Handel mit CFDs birgt wegen des Hebels ein hohes Risiko, Geld zu verlieren, und die meisten Konten von Privatanlegern verlieren beim CFD-Handel Geld. Zahl nur so viel ein, wie du bereit bist zu verlieren.</p>
+  </article>
+  <aside class="g-side" aria-label="Inhalt des Guides">
+    <nav class="toc"><b>Inhalt</b><ol><li><a href="#sto-je">Was ist MetaTrader 5?</a></li><li><a href="#demo">Erster Schritt: Demokonto</a></li><li><a href="#ekrani">Die vier Bildschirme, die du brauchst</a></li><li><a href="#trade">So eröffnest du einen Trade, Schritt für Schritt</a></li><li><a href="#upravljanje">Einen offenen Trade managen</a></li><li><a href="#greske">Fehler in der App, die wir alle gemacht haben</a></li></ol></nav>
+    <div class="g-cta"><b>5 Tage kostenlos testen</b><p>Fünf Werktage lang bekommst du unsere Trade-Ideen für Gold, mit Einstieg, Stop-Loss und Ziel, in unseren kroatischsprachigen Gruppen. Ohne Einzahlung und ohne Karte.</p><a class="btn gold sm" href="https://t.me/+A08JT_qS7dE4ZDg0" target="_blank" rel="noopener">Kostenlos reinschauen<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a><a class="g-cta-2" href="../../zero-to-trader/">Oder starte bei null: Zero to Trader</a></div>
+  </aside>
+</div></section>
+<div class="wrap"><section class="g-next" aria-labelledby="g-next-h"><h2 id="g-next-h">Weiterlesen</h2><div class="g-next-in"><a href="../tradingview/"><b>TradingView für Anfänger</b><span>Wie du ein kostenloses TradingView-Konto eröffnest, den Gold-Chart einrichtest, Timeframes nutzt, Zonen einzeichnest und eine Vorlage speicherst. Ohne einen Haufen Indikatoren.</span><small>4 Min. Lesezeit<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></small></a><a href="../pip-i-lot/"><b>Was sind Pip und Lot, und welche Lotgröße nehmen?</b><span>Wie du Pips bei Gold und Forex zählst, wie viel 0,01 Lot wert ist und wie du die Positionsgröße nach deinem Risiko berechnest. Mit Rechner.</span><small>5 Min. Lesezeit<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></small></a><a href="../demo-ili-pravi-racun/"><b>Demokonto oder Echtgeld: wann du umsteigen solltest</b><span>Wofür ein Demokonto gut ist, wie lange du darauf bleiben solltest, woran du merkst, dass du bereit für echtes Geld bist, und warum sich die ersten Wochen auf dem Live-Konto anders anfühlen.</span><small>4 Min. Lesezeit<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></small></a></div></section></div>
+
+<section class="sec help">
+  <div class="wrap help-in rv">
+    <div><h2>Schau live zu, wie wir das machen.</h2><p class="sub">Im Free Trial bekommst du fünf Werktage lang unsere Trade-Ideen für Gold und siehst, wie die Community sie tradet. Die Gruppen laufen auf Kroatisch. Ohne Einzahlung und ohne Verpflichtung.</p></div>
+    <div class="ctas left"><a class="btn gold" href="https://t.me/+A08JT_qS7dE4ZDg0" target="_blank" rel="noopener">Kostenlos testen<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a><a class="btn glass" href="../../zero-to-trader/">Zero to Trader</a></div>
+  </div>
+</section>
+</main>
+<footer class="ft"><div class="wrap">
+  <div class="ft-top">
+    <a class="ft-brand" href="../../" aria-label="Uspon Elite, Startseite"><img src="../../../img/logo-full-360.png" alt="Uspon Elite" width="158" height="180" loading="lazy"></a>
+    <div class="ft-cols">
+      <div><h4>Community</h4><a href="../../tko-smo/">Über uns</a><a href="../../tko-smo/#osnivaci">Gründer</a><a href="../../iznutra/#zajednica">Community</a><a href="../../recenzije/">Erfahrungen</a></div>
+      <div><h4>Einblicke</h4><a href="../../iznutra/#live">Live-Sessions</a><a href="../../edukacija/">Kurse</a><a href="../../trade-ideje/">Trade-Ideen</a><a href="../../automatizacije/">Copy Trading</a></div>
+      <div><h4>Loslegen</h4><a href="../../free-trial/">Free Trial</a><a href="../../pristup/">So kommst du rein</a><a href="../../zero-to-trader/">Zero to Trader</a><a href="../../vodici/">Guides</a><a href="../../kalkulator-pozicije/">Positionsrechner</a><a href="../../pitanja/">Fragen</a></div>
+      <div><h4>Folge uns</h4><a href="https://instagram.com/itssmaarko" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@itssmaarko" target="_blank" rel="noopener">TikTok</a><a href="https://t.me/Markocikvar" target="_blank" rel="noopener">Telegram</a><a href="https://portal.usponelite.com" target="_blank" rel="noopener">Portal-Login</a></div>
+    </div>
+  </div>
+  <p class="ft-risk">Der Handel mit CFDs birgt wegen des Hebels ein hohes Risiko, Geld zu verlieren. Zahl nur so viel ein, wie du bereit bist zu verlieren.</p>
+  <p class="ft-legal">Uspon Elite ist eine Bildungs-Community und weder Broker noch Anlageberater. Nichts auf dieser Seite ist eine Finanzberatung. Vergangene Ergebnisse garantieren keine zukünftigen.</p>
+  <p class="ft-legal">© 2026 Uspon Elite · <a href="../../uvjeti/">Nutzungsbedingungen</a> · <a href="../../privatnost/">Datenschutz</a></p>
+</div></footer>
+<script src="../../../d4.de.js" defer></script>
+<script src="../../../vodici.de.js" defer></script>
+</body></html>

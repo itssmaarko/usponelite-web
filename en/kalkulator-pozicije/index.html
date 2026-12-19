@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Position size, lot and risk calculator for forex and gold · Uspon Elite</title>
+<link rel="alternate" hreflang="hr" href="https://usponelite.com/kalkulator-pozicije/">
+<link rel="alternate" hreflang="en" href="https://usponelite.com/en/kalkulator-pozicije/">
+<link rel="alternate" hreflang="de" href="https://usponelite.com/de/kalkulator-pozicije/">
+<link rel="alternate" hreflang="x-default" href="https://usponelite.com/kalkulator-pozicije/">
+<meta name="description" content="Free position size and risk calculator: what lot size to use for gold (XAUUSD) and forex based on 1% risk, your stop loss and an account in euros or dollars. With take profit, multiple entries and an explanation of the math.">
+<link rel="canonical" href="https://usponelite.com/en/kalkulator-pozicije/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Uspon Elite"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Position size, lot and risk calculator for forex and gold · Uspon Elite"><meta property="og:description" content="Free position size and risk calculator: what lot size to use for gold (XAUUSD) and forex based on 1% risk, your stop loss and an account in euros or dollars. With take profit, multiple entries and an explanation of the math."><meta property="og:url" content="https://usponelite.com/en/kalkulator-pozicije/">
+<meta property="og:image" content="https://usponelite.com/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://usponelite.com/img/og.jpg">
+<link rel="apple-touch-icon" href="../../img/mark.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Kalkulator pozicije za forex i zlato", "url": "https://usponelite.com/kalkulator-pozicije/", "inLanguage": "hr", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Uspon Elite", "url": "https://usponelite.com/"}, "description": "Besplatni kalkulator pozicije i rizika na hrvatskom: koliki lot uzeti za zlato (XAUUSD) i forex prema riziku od 1 %, stop lossu i računu u eurima ili dolarima. Uz take profit, više ulaza i objašnjenje izračuna."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kako izračunati veličinu pozicije?", "acceptedAnswer": {"@type": "Answer", "text": "Podijeli iznos koji riskiraš s udaljenošću stop lossa u pipsima i s vrijednošću jednog pipa za 1 lot. Primjer: 10 $ rizika / (50 pipsa × 10 $) = 0,02 lota. Kalkulator iznad to radi umjesto tebe, i za račun u eurima."}}, {"@type": "Question", "name": "Što znači 1 % rizika?", "acceptedAnswer": {"@type": "Answer", "text": "Ako trade udari u stop loss, izgubiš 1 % računa. Na računu od 1000 € to je 10 €. Lot se namješta tako da gubitak na stop lossu bude točno taj iznos, bez obzira na to koliko je stop loss udaljen."}}, {"@type": "Question", "name": "Koliki lot za 1000 eura?", "acceptedAnswer": {"@type": "Answer", "text": "Ovisi o stop lossu. Uz rizik od 1 % (10 €) i stop loss od 50 pipsa na zlatu to je oko 0,02 lota. Uz stop loss od 25 pipsa bilo bi 0,04 lota. Lot se uvijek računa iz rizika i stop lossa, a ne iz veličine računa."}}, {"@type": "Question", "name": "Koliko vrijedi pip na zlatu?", "acceptedAnswer": {"@type": "Answer", "text": "Kod većine brokera 1 pip na zlatu je pomak od 0,10 $, a 1 lot je 100 unci, pa pip vrijedi 10 $ po lotu, odnosno 0,10 $ uz 0,01 lota. Neki brokeri broje drukčije, zato u MetaTraderu provjeri specifikaciju simbola."}}, {"@type": "Question", "name": "Zašto mi kalkulator kaže da je lot premali?", "acceptedAnswer": {"@type": "Answer", "text": "Najmanji lot kod većine brokera je 0,01. Ako je stop loss jako širok, a račun mali, ni 0,01 ne stane u tvoj rizik. Tad je bolje suziti stop loss na smislenije mjesto ili preskočiti trade nego povećati rizik."}}, {"@type": "Question", "name": "Je li ovaj kalkulator točan za mog brokera?", "acceptedAnswer": {"@type": "Answer", "text": "Računa po standardnim specifikacijama (1 lot = 100.000 jedinica valute ili 100 unci zlata), za indekse po OANDA-inim specifikacijama, i po dnevnom tečaju Europske središnje banke. Kod većine brokera rezultat je isti, ali u MetaTraderu uvijek provjeri iznos prije ulaza."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Početna", "item": "https://usponelite.com/"}, {"@type": "ListItem", "position": 2, "name": "Kalkulator pozicije", "item": "https://usponelite.com/kalkulator-pozicije/"}]}]}</script>
+<meta name="theme-color" content="#05060A">
+<link rel="icon" href="../../img/mark.png">
+<link rel="preload" href="../../fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../d4.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div></div>
+<header class="nav" id="nav"><div class="wrap nav-in">
+  <a class="brand" href="../" aria-label="Uspon Elite, home"><img class="bl" src="../../img/logo-full-360.png" alt="" width="158" height="180"><span class="bt">Uspon Elite</span></a>
+  <nav class="links" aria-label="Main menu"><a href="../tko-smo/">About us</a><div class="dd"><a href="../iznutra/">Inside<svg class="car" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></a><div class="dd-m"><div class="dd-in"><a href="../iznutra/#live"><b>Live sessions</b><span>Kay trades gold live, Mon-Thu 2-4 pm CET</span></a><a href="../edukacija/"><b>Courses</b><span>6 courses and 7 PDF guides</span></a><a href="../trade-ideje/"><b>Trade ideas</b><span>Gold Momentum, Swing Gold, Uspon Elite Trading</span></a><a href="../automatizacije/"><b>Copy trading</b><span>Uspon Elite AI and WS Gold</span></a><a href="../iznutra/#zajednica"><b>Community</b><span>Community chat and live events</span></a><a href="../iznutra/#portal"><b>Portal</b><span>Everything in one place</span></a></div></div></div><a href="../zero-to-trader/">Zero to Trader</a><a href="../free-trial/">Free trial</a><a href="../recenzije/">Reviews</a><a href="../vodici/">Guides</a><a href="../pitanja/">FAQ</a></nav>
+  <div class="nav-r">
+    <div class="lang" role="group" aria-label="Language"><a href="../../kalkulator-pozicije/" lang="hr" title="Hrvatski"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="10" fill="#FF0000"/><rect y="10" width="60" height="10" fill="#fff"/><rect y="20" width="60" height="10" fill="#171796"/><clipPath id="hrs1"><path d="M26 9h8v7a4 4 0 0 1-8 0z"/></clipPath><rect x="26.0" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><rect x="27.6" y="6.4" width="1.6" height="2.4" rx=".3" fill="#0093DD"/><rect x="29.2" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><rect x="30.8" y="6.4" width="1.6" height="2.4" rx=".3" fill="#0093DD"/><rect x="32.4" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><g clip-path="url(#hrs1)"><rect x="26" y="9" width="8" height="11" fill="#fff"/><rect x="26.0" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="9.0" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="9.0" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="26.0" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="27.6" y="10.6" width="1.6" height="1.6" fill="#FF0000"/><rect x="29.2" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="30.8" y="10.6" width="1.6" height="1.6" fill="#FF0000"/><rect x="32.4" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="26.0" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="12.2" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="12.2" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="26.0" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="27.6" y="13.8" width="1.6" height="1.6" fill="#FF0000"/><rect x="29.2" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="30.8" y="13.8" width="1.6" height="1.6" fill="#FF0000"/><rect x="32.4" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="26.0" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="15.4" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="15.4" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="26" y="17" width="8" height="3" fill="#FF0000" opacity="0"/></g><path d="M26 9h8v7a4 4 0 0 1-8 0z" fill="none" stroke="#FF0000" stroke-width=".5"/></svg><span>HR</span></a><a href="../../en/kalkulator-pozicije/" lang="en" title="English" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="gbs1"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="gbt1"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#gbs1)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#gbt1)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></svg><span>EN</span></a><a href="../../de/kalkulator-pozicije/" lang="de" title="Deutsch"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="10"/><rect y="10" width="60" height="10" fill="#DD0000"/><rect y="20" width="60" height="10" fill="#FFCE00"/></svg><span>DE</span></a></div>
+    <a class="login" href="https://portal.usponelite.com" target="_blank" rel="noopener">Log in</a>
+    <a class="btn gold sm" href="https://t.me/+A08JT_qS7dE4ZDg0" target="_blank" rel="noopener">Try it free</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</div>
+<div class="mnav wrap" id="mnav" hidden>
+  <div class="mgrid">
+    <a class="mcard" href="../tko-smo/"><b>About us</b><span>Our story, founders and goals</span></a>
+    <div class="mcard big">
+      <a class="mh" href="../iznutra/"><b>A look inside</b><span>Everything you get as a member</span></a>
+      <div class="msub"><a href="../iznutra/#live">Live sessions</a><a href="../edukacija/">Courses</a><a href="../trade-ideje/">Trade ideas</a><a href="../automatizacije/">Copy trading</a><a href="../iznutra/#zajednica">Community</a><a href="../iznutra/#portal">Portal</a></div>
+    </div>
+    <a class="mcard" href="../zero-to-trader/"><b>Zero to Trader</b><span>The academy, $60</span></a><a class="mcard" href="../free-trial/"><b>Free trial</b><span>5 days free</span></a><a class="mcard" href="../recenzije/"><b>Reviews</b><span>What members say</span></a><a class="mcard" href="../vodici/"><b>Guides</b><span>Free trading guides</span></a><a class="mcard" href="../pitanja/"><b>FAQ</b><span>Before you join</span></a>
+  </div>
+  <div class="mact"><a class="btn gold" href="../pristup/">How to join<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a><a class="btn glass" href="https://portal.usponelite.com" target="_blank" rel="noopener">Portal login</a></div>
+  <div class="lang" role="group" aria-label="Language"><a href="../../kalkulator-pozicije/" lang="hr" title="Hrvatski"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="10" fill="#FF0000"/><rect y="10" width="60" height="10" fill="#fff"/><rect y="20" width="60" height="10" fill="#171796"/><clipPath id="hrs2"><path d="M26 9h8v7a4 4 0 0 1-8 0z"/></clipPath><rect x="26.0" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><rect x="27.6" y="6.4" width="1.6" height="2.4" rx=".3" fill="#0093DD"/><rect x="29.2" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><rect x="30.8" y="6.4" width="1.6" height="2.4" rx=".3" fill="#0093DD"/><rect x="32.4" y="6.4" width="1.6" height="2.4" rx=".3" fill="#171796"/><g clip-path="url(#hrs2)"><rect x="26" y="9" width="8" height="11" fill="#fff"/><rect x="26.0" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="9.0" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="9.0" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="9.0" width="1.6" height="1.6" fill="#FF0000"/><rect x="26.0" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="27.6" y="10.6" width="1.6" height="1.6" fill="#FF0000"/><rect x="29.2" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="30.8" y="10.6" width="1.6" height="1.6" fill="#FF0000"/><rect x="32.4" y="10.6" width="1.6" height="1.6" fill="#fff"/><rect x="26.0" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="12.2" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="12.2" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="12.2" width="1.6" height="1.6" fill="#FF0000"/><rect x="26.0" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="27.6" y="13.8" width="1.6" height="1.6" fill="#FF0000"/><rect x="29.2" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="30.8" y="13.8" width="1.6" height="1.6" fill="#FF0000"/><rect x="32.4" y="13.8" width="1.6" height="1.6" fill="#fff"/><rect x="26.0" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="27.6" y="15.4" width="1.6" height="1.6" fill="#fff"/><rect x="29.2" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="30.8" y="15.4" width="1.6" height="1.6" fill="#fff"/><rect x="32.4" y="15.4" width="1.6" height="1.6" fill="#FF0000"/><rect x="26" y="17" width="8" height="3" fill="#FF0000" opacity="0"/></g><path d="M26 9h8v7a4 4 0 0 1-8 0z" fill="none" stroke="#FF0000" stroke-width=".5"/></svg><span>HR</span></a><a href="../../en/kalkulator-pozicije/" lang="en" title="English" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="gbs2"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="gbt2"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#gbs2)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#gbt2)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></svg><span>EN</span></a><a href="../../de/kalkulator-pozicije/" lang="de" title="Deutsch"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="10"/><rect y="10" width="60" height="10" fill="#DD0000"/><rect y="20" width="60" height="10" fill="#FFCE00"/></svg><span>DE</span></a></div>
+</div></header>
+<main id="main">
+<section class="sec g-hero kc-hero" id="top"><div class="wrap">
+  <h1>Position size calculator for forex and gold</h1>
+  <p class="lead">Enter your account size, risk and stop loss, and the calculator tells you what lot size to use. Works for euro and dollar accounts, for gold and the major currency pairs, with take profit and splitting across multiple entries.</p>
+</div></section>
+<section class="kc-wrap"><div class="wrap">
+<div class="kc" id="kc" data-rates='{"EUR": 0.93423, "JPY": 161.5, "CHF": 0.86818, "CAD": 1.4437, "GBP": 0.78146}' data-syms='{"XAUUSD": {"pip": 0.1, "cur": "USD", "pv": 10, "dec": 2, "step": 0.01, "pts": false}, "EURUSD": {"pip": 0.0001, "cur": "USD", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "GBPUSD": {"pip": 0.0001, "cur": "USD", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "AUDUSD": {"pip": 0.0001, "cur": "USD", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "NZDUSD": {"pip": 0.0001, "cur": "USD", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "USDJPY": {"pip": 0.01, "cur": "JPY", "pv": 1000, "dec": 3, "step": 0.01, "pts": false}, "EURJPY": {"pip": 0.01, "cur": "JPY", "pv": 1000, "dec": 3, "step": 0.01, "pts": false}, "GBPJPY": {"pip": 0.01, "cur": "JPY", "pv": 1000, "dec": 3, "step": 0.01, "pts": false}, "USDCHF": {"pip": 0.0001, "cur": "CHF", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "USDCAD": {"pip": 0.0001, "cur": "CAD", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "EURGBP": {"pip": 0.0001, "cur": "GBP", "pv": 10, "dec": 5, "step": 0.01, "pts": false}, "US30": {"pip": 1, "cur": "USD", "pv": 5, "dec": 1, "step": 0.002, "pts": true}, "NAS100": {"pip": 1, "cur": "USD", "pv": 20, "dec": 1, "step": 0.001, "pts": true}, "OTHER": {"pip": 1, "cur": "USD", "pv": 1, "dec": 2, "step": 0.01, "pts": true}}'>
+ <form class="kc-in" novalidate>
+  <fieldset class="kc-g"><legend>Account and risk</legend>
+   <div class="kc-row inl">
+    <label class="kc-f grow">Account balance<input name="acc" inputmode="decimal" value="1000" autocomplete="off"></label>
+    <div class="seg" role="radiogroup" aria-label="Account currency"><label><input type="radio" name="cur" value="EUR" checked><span>EUR</span></label><label><input type="radio" name="cur" value="USD"><span>USD</span></label></div>
+   </div>
+   <div class="kc-row inl">
+    <label class="kc-f grow"><span class="kc-rl">Risk per trade</span><input name="risk" inputmode="decimal" value="1" autocomplete="off"></label>
+    <div class="seg" role="radiogroup" aria-label="Risk in"><label><input type="radio" name="rmode" value="pct" checked><span>%</span></label><label><input type="radio" name="rmode" value="amt"><span class="kc-cur">€</span></label></div>
+   </div>
+   <div class="chips" aria-label="Quick risk presets"><button type="button" data-risk="0.5">0,5 %</button><button type="button" data-risk="1">1 %</button><button type="button" data-risk="2">2 %</button><button type="button" data-risk="5">5 %</button></div>
+  </fieldset>
+  <fieldset class="kc-g"><legend>Trade</legend>
+   <label class="kc-f">Instrument<select name="sym"><option value="XAUUSD">Gold (XAUUSD)</option><option value="EURUSD">EURUSD</option><option value="GBPUSD">GBPUSD</option><option value="AUDUSD">AUDUSD</option><option value="NZDUSD">NZDUSD</option><option value="USDJPY">USDJPY</option><option value="EURJPY">EURJPY</option><option value="GBPJPY">GBPJPY</option><option value="USDCHF">USDCHF</option><option value="USDCAD">USDCAD</option><option value="EURGBP">EURGBP</option><option value="US30">US30 (Dow Jones), OANDA</option><option value="NAS100">NAS100 (US100), OANDA</option><option value="OTHER">Other (enter the point value)</option></select></label>
+   <label class="kc-f kc-other" hidden>Value of 1 point for 1 lot (USD)<input name="opv" inputmode="decimal" value="1" autocomplete="off"><small>You'll find it in the symbol specification in MetaTrader (right-click the symbol, then Specification).</small></label>
+   <div class="seg wide" role="radiogroup" aria-label="How you enter the stop loss"><label><input type="radio" name="slmode" value="pips" checked><span>Stop loss in pips</span></label><label><input type="radio" name="slmode" value="price"><span>Entry and stop loss as prices</span></label></div>
+   <label class="kc-f kc-pips"><span class="kc-slu">Stop loss (pips)</span><input name="sl" inputmode="decimal" value="50" autocomplete="off"></label>
+   <div class="kc-row kc-price" hidden>
+    <label class="kc-f grow">Entry price<input name="entry" inputmode="decimal" autocomplete="off" placeholder="e.g. 4120.50"></label>
+    <label class="kc-f grow">Stop loss<input name="slp" inputmode="decimal" autocomplete="off" placeholder="e.g. 4115.50"></label>
+   </div>
+   <div class="kc-row">
+    <label class="kc-f grow">Risk-to-reward ratio (1:x)<input name="rr" inputmode="decimal" value="2" autocomplete="off"></label>
+    <label class="kc-f grow">Number of entries<select name="n"><option>1</option><option>2</option><option>3</option></select></label>
+   </div>
+  </fieldset>
+ </form>
+ <div class="kc-out" id="kc-res" aria-live="polite">
+  <div class="kc-big"><span>Position size</span><output name="o-lot">-</output>
+   <button type="button" class="kc-copy" hidden>Copy lot</button></div>
+  <p class="kc-split" hidden></p>
+  <dl class="kc-list">
+   <div><dt>You're risking</dt><dd><output name="o-risk">-</output></dd></div>
+   <div><dt>Actual risk after rounding</dt><dd><output name="o-real">-</output></dd></div>
+   <div><dt class="kc-pl">Pip value for this position</dt><dd><output name="o-pip">-</output></dd></div>
+   <div><dt>Stop loss</dt><dd><output name="o-sl">-</output></dd></div>
+   <div><dt>Take profit</dt><dd><output name="o-tp">-</output></dd></div>
+   <div><dt>Potential profit</dt><dd><output name="o-win">-</output></dd></div>
+  </dl>
+  <p class="kc-warn" hidden></p>
+  <details class="kc-how"><summary>How we calculated it</summary><p class="kc-formula"></p></details>
+  <div class="kc-series"><b>If you lose several trades in a row at this risk</b><div class="kc-ser"></div></div>
+ </div>
+ <a class="kc-bar" href="#kc-res" hidden><span>Lot</span><b>-</b><small>Details ↓</small></a>
+ <noscript><p class="kc-nojs">Kalkulator treba JavaScript. Ručno: lot = rizik u dolarima / (stop loss u pipsima × 10). Za zlato i EURUSD vrijedi 10 $ po pipu za 1 lot.</p></noscript>
+</div>
+<p class="kc-src">Exchange rates: European Central Bank, updated daily. Calculated using standard specifications (1 lot = 100,000 units of currency or 100 ounces of gold, a pip on gold is $0.10, indices per OANDA: US30 $5 and NAS100 $20 per point for 1 lot). Check the amount in MetaTrader before you enter.</p></div></section>
+<section class="g-wrap kc-text"><div class="wrap"><article class="g-art kc-art">
+<h2 id="formula">How position size is calculated</h2>
+<p>The formula is the same on every market:</p>
+<div class="g-box"><b>Lot = risk amount / (stop loss in pips × pip value for 1 lot)</b><p>Account $1,000, 1% risk = $10. Stop loss on gold: 50 pips. On gold, a pip is worth $10 for 1 lot. Lot = 10 / (50 × 10) = 0.02.</p></div>
+<p>If your account is in euros and the pip value is in dollars, the calculator converts the pip value at the European Central Bank's daily rate. It rounds the result <strong>down</strong> to 0.01 lot, because it's better to risk a little less than a little more. How much you're risking after rounding is shown right below the lot.</p>
+
+<h2 id="1-posto">What 1% risk means</h2>
+<p>1% risk means that one trade that hits your stop loss costs you 1% of your account. No more, no matter how far away the stop loss is. When the stop loss is wider, the lot is smaller, and when it's tighter, the lot is bigger. The amount you lose stays the same.</p>
+<div class="g-scroll"><table class="g-tab">
+<thead><tr><th>Account</th><th>0,5 %</th><th>1 %</th><th>2 %</th><th>5 %</th></tr></thead>
+<tbody>
+<tr><td>300 €</td><td>1,50 €</td><td>3 €</td><td>6 €</td><td>15 €</td></tr>
+<tr><td>1000 €</td><td>5 €</td><td>10 €</td><td>20 €</td><td>50 €</td></tr>
+<tr><td>5000 €</td><td>25 €</td><td>50 €</td><td>100 €</td><td>250 €</td></tr>
+</tbody></table></div>
+<p>For most people, 1 to 2% is a reasonable risk. Why, and what happens to your account during a losing streak, is explained in our guide on <a href="../vodici/upravljanje-rizikom/">risk management</a>.</p>
+
+<h2 id="pip">What a pip is worth</h2>
+<div class="g-scroll"><table class="g-tab">
+<thead><tr><th>Instrument</th><th>1 pip is a move of</th><th>1 pip for 1 lot</th><th>1 pip for 0.01 lot</th></tr></thead>
+<tbody><tr><td>Gold (XAUUSD)</td><td>0,1</td><td>10 USD</td><td>0.10 USD</td></tr><tr><td>EURUSD</td><td>0,0001</td><td>10 USD</td><td>0.10 USD</td></tr><tr><td>GBPUSD</td><td>0,0001</td><td>10 USD</td><td>0.10 USD</td></tr><tr><td>AUDUSD</td><td>0,0001</td><td>10 USD</td><td>0.10 USD</td></tr><tr><td>NZDUSD</td><td>0,0001</td><td>10 USD</td><td>0.10 USD</td></tr><tr><td>USDJPY</td><td>0,01</td><td>1,000 JPY</td><td>10 JPY</td></tr><tr><td>EURJPY</td><td>0,01</td><td>1,000 JPY</td><td>10 JPY</td></tr><tr><td>GBPJPY</td><td>0,01</td><td>1,000 JPY</td><td>10 JPY</td></tr><tr><td>USDCHF</td><td>0,0001</td><td>10 CHF</td><td>0.10 CHF</td></tr><tr><td>USDCAD</td><td>0,0001</td><td>10 CAD</td><td>0.10 CAD</td></tr><tr><td>EURGBP</td><td>0,0001</td><td>10 GBP</td><td>0.10 GBP</td></tr></tbody></table></div>
+<h3>Indices: US30 and NAS100</h3>
+<p>With indices you count points instead of pips, and the value of a point is different with every broker. The calculator uses OANDA's specifications for Europe: for <strong>US30</strong>, 1 lot is worth $5 per point and the minimum lot is 0.002. For <strong>NAS100</strong> (US100 at OANDA), 1 lot is worth $20 per point and the minimum lot is 0.001. If your broker is different, choose “Other” and enter the point value from the symbol specification in MetaTrader.</p>
+<p>For pairs where the dollar isn't the second currency (JPY, CHF, CAD, GBP), the pip value in dollars changes with the exchange rate, which is why the calculator recalculates it every day. There's more on pips and lots in our <a href="../vodici/pip-i-lot/">pips and lots</a> guide.</p>
+
+<h2 id="vise-ulaza">Multiple entries and take profit</h2>
+<p>When you enter the same zone two or three times, the total risk is split across all your entries. The calculator divides the total lot and shows the lot for each entry, again rounded down. Take profit is calculated from the risk-to-reward ratio: with a 1:2 ratio and a 50-pip stop loss, the target is 100 pips from the entry.</p>
+
+<section class="g-faq" aria-labelledby="kc-faq-h"><h2 id="kc-faq-h">Position size calculator FAQ</h2><details class="qa"><summary>How do I calculate position size?</summary><p>Divide the amount you're risking by the stop loss distance in pips and by the value of one pip for 1 lot. Example: $10 risk / (50 pips × $10) = 0.02 lot. The calculator above does it for you, euro accounts included.</p></details><details class="qa"><summary>What does 1% risk mean?</summary><p>If the trade hits your stop loss, you lose 1% of your account. On a €1,000 account that's €10. The lot is set so that the loss at the stop loss is exactly that amount, no matter how far away the stop loss is.</p></details><details class="qa"><summary>What lot size for a €1,000 account?</summary><p>It depends on the stop loss. With 1% risk (€10) and a 50-pip stop loss on gold, it's about 0.02 lot. With a 25-pip stop loss it would be 0.04 lot. Lot size is always calculated from your risk and stop loss, not from your account size.</p></details><details class="qa"><summary>What is a pip worth on gold?</summary><p>With most brokers, 1 pip on gold is a $0.10 move and 1 lot is 100 ounces, so a pip is worth $10 per lot, or $0.10 at 0.01 lot. Some brokers count it differently, so check the symbol specification in MetaTrader.</p></details><details class="qa"><summary>Why does the calculator say my lot is too small?</summary><p>The minimum lot with most brokers is 0.01. If your stop loss is very wide and your account is small, even 0.01 doesn't fit your risk. In that case it's better to tighten the stop loss to a more sensible level, or skip the trade, than to raise your risk.</p></details><details class="qa"><summary>Is this calculator accurate for my broker?</summary><p>It calculates using standard specifications (1 lot = 100,000 units of currency or 100 ounces of gold), OANDA's specifications for indices, and the European Central Bank's daily exchange rate. With most brokers the result is the same, but always check the amount in MetaTrader before you enter.</p></details></section>
+<p class="g-risk">The calculator is a calculation aid, not financial advice. Trading CFDs carries a high risk of losing money because of leverage. Only deposit what you can afford to lose.</p>
+</article></div></section>
+
+<section class="sec help">
+  <div class="wrap help-in rv">
+    <div><h2>You know your lot size. Now you need a good entry.</h2><p class="sub">In the free trial you get our gold trade ideas for five business days, each with an entry, a stop loss and a target. Work out your lot size here.</p></div>
+    <div class="ctas left"><a class="btn gold" href="https://t.me/+A08JT_qS7dE4ZDg0" target="_blank" rel="noopener">Try it free<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a><a class="btn glass" href="../vodici/">Guides</a></div>
+  </div>
+</section>
+</main>
+<footer class="ft"><div class="wrap">
+  <div class="ft-top">
+    <a class="ft-brand" href="../" aria-label="Uspon Elite, home"><img src="../../img/logo-full-360.png" alt="Uspon Elite" width="158" height="180" loading="lazy"></a>
+    <div class="ft-cols">
+      <div><h4>Community</h4><a href="../tko-smo/">About us</a><a href="../tko-smo/#osnivaci">Founders</a><a href="../iznutra/#zajednica">Community</a><a href="../recenzije/">Reviews</a></div>
+      <div><h4>Inside</h4><a href="../iznutra/#live">Live sessions</a><a href="../edukacija/">Courses</a><a href="../trade-ideje/">Trade ideas</a><a href="../automatizacije/">Copy trading</a></div>
+      <div><h4>Get started</h4><a href="../free-trial/">Free trial</a><a href="../pristup/">How to join</a><a href="../zero-to-trader/">Zero to Trader</a><a href="../vodici/">Guides</a><a href="../kalkulator-pozicije/">Position size calculator</a><a href="../pitanja/">FAQ</a></div>
+      <div><h4>Follow us</h4><a href="https://instagram.com/itssmaarko" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@itssmaarko" target="_blank" rel="noopener">TikTok</a><a href="https://t.me/Markocikvar" target="_blank" rel="noopener">Telegram</a><a href="https://portal.usponelite.com" target="_blank" rel="noopener">Portal login</a></div>
+    </div>
+  </div>
+  <p class="ft-risk">Trading CFDs carries a high risk of losing money because of leverage. Only deposit what you can afford to lose.</p>
+  <p class="ft-legal">Uspon Elite is an educational community, not a broker or an investment adviser. Nothing on this website is financial advice. Past results do not guarantee future results.</p>
+  <p class="ft-legal">© 2026 Uspon Elite · <a href="../uvjeti/">Terms of use</a> · <a href="../privatnost/">Privacy</a></p>
+</div></footer>
+<script src="../../d4.en.js" defer></script>
+<script src="../../kalkulator.en.js" defer></script>
+</body></html>
