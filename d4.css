@@ -664,7 +664,7 @@ a.fd:hover h3{color:#E9CF7E}
 .split-cta .vm.vert{max-width:300px;margin-inline:auto}
 @media (max-width:900px){.grp{grid-template-columns:1fr;gap:32px}.grp.flip .grp-t{order:0}}
 
-/* automatizacije */
+/* copy trading */
 .what-in{display:grid;grid-template-columns:.7fr 1.3fr;gap:56px}
 .what-in h2{font-size:clamp(34px,3.6vw,54px)}
 .what .big{font-size:clamp(24px,2.4vw,34px);line-height:1.25;letter-spacing:-.02em}
