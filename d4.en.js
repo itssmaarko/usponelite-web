@@ -128,3 +128,16 @@ document.querySelectorAll('.vm').forEach(el => {
     row.scrollBy({ left: (+b.dataset.d) * ((card ? card.offsetWidth : 340) + 18), behavior: 'smooth' });
   }));
 })();
+
+// kviz "Odakle kreneš?": dva pitanja, rezultat odmah (Marko 20. 12.)
+(() => {
+  const f = document.getElementById('qz');
+  if (!f) return;
+  const pick = () => {
+    const a = (f.querySelector('input[name=q1]:checked') || {}).value, b = (f.querySelector('input[name=q2]:checked') || {}).value;
+    if (!a || !b) return;
+    const k = a === 'racun' ? 'c' : a === 'demo' ? 'd' : b === 'malo' ? 'a' : 'b';
+    f.querySelectorAll('.qz-r').forEach(r => { r.hidden = r.dataset.r !== k; });
+  };
+  f.addEventListener('change', pick);
+})();

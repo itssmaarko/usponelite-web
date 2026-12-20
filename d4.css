@@ -1158,3 +1158,40 @@ a.mcard:hover,.mh:hover{background:rgba(255,255,255,.08);border-color:rgba(212,1
 
 /* duge njemačke riječi u naslovima (EN/DE verzija 19. 12.) */
 :lang(de) :is(h1,h2,h3){-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+/* 20. 12. Markove odluke: trial ispod naslova, mali link, traka videa, kviz, za koga nije */
+.hero .trial-what{margin:18px auto 0;max-width:40em;font-size:16px;line-height:1.55;color:var(--ink2);text-wrap:pretty}
+.hero .trial-what b{color:var(--ink)}
+.minor-link{margin:14px 0 0;font-size:15px;color:var(--ink2)}
+.minor-link a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.minor-link a:hover{color:var(--ink)}
+.vtop{padding-top:72px}
+.stv.three{grid-template-columns:repeat(3,1fr)}
+@media (min-width:1100px){.stv.three{grid-template-columns:repeat(3,1fr);gap:24px}.stv.three figcaption{font-size:15px}}
+@media (max-width:640px){.stv.three{grid-template-columns:none;grid-auto-columns:72%}}
+.quiz-in{max-width:960px}
+.qz{margin-top:36px;display:grid;gap:28px}
+.qz fieldset{border:0;margin:0;padding:0}
+.qz legend{font-size:20px;font-weight:700;margin-bottom:14px;padding:0}
+.qz-os{display:flex;flex-wrap:wrap;gap:12px}
+.qz-o{position:relative;cursor:pointer}
+.qz-o input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.qz-o span{display:inline-block;padding:14px 22px;border-radius:999px;background:rgba(255,255,255,.06);font-size:16px;color:var(--ink);transition:background .2s,color .2s,transform .15s}
+.qz-o:hover span{background:rgba(255,255,255,.11)}
+.qz-o input:checked+span{background:var(--gold);color:#0B0D10;font-weight:600}
+.qz-o input:focus-visible+span{outline:2px solid var(--gold);outline-offset:3px}
+.qz-o:active span{transform:scale(.97)}
+.qz-r{padding:28px 32px;border-radius:22px;background:rgba(212,175,55,.09);animation:qzin .35s ease-out}
+.qz-r p{font-size:19px;line-height:1.5;margin:0 0 20px;max-width:40em}
+@keyframes qzin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.qz-r{animation:none}.qz-o span{transition:none}}
+.notfor-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+.notfor .big{font-size:26px;line-height:1.35;margin:0 0 18px;color:var(--ink)}
+.notfor p{font-size:18px;line-height:1.55;color:var(--ink2);margin:0}
+@media (max-width:900px){.notfor-in{grid-template-columns:1fr;gap:20px}.notfor .big{font-size:22px}.qz-o span{padding:12px 18px;font-size:15px}.qz-r{padding:22px}}
+.urg{margin:18px 0 0;padding:14px 18px;border-radius:14px;background:rgba(212,175,55,.1);font-size:17px;line-height:1.5;color:var(--ink)}
+.accts{margin:0 0 28px;max-width:46em;font-size:16px;line-height:1.55;color:var(--ink2)}
+.ostart-in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:48px;align-items:end;padding:44px;border-radius:28px;background:rgba(212,175,55,.07)}
+.ostart-in p{font-size:18px;line-height:1.55;color:var(--ink2);margin:0 0 20px}
+.ostart .os-left{color:var(--ink);font-size:20px}
+.ostart .os-left b{color:var(--gold);font-size:34px;margin-right:6px}
+@media (max-width:900px){.ostart-in{grid-template-columns:1fr;gap:12px;padding:28px 22px}}
