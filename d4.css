@@ -1195,3 +1195,7 @@ a.mcard:hover,.mh:hover{background:rgba(255,255,255,.08);border-color:rgba(212,1
 .ostart .os-left{color:var(--ink);font-size:20px}
 .ostart .os-left b{color:var(--gold);font-size:34px;margin-right:6px}
 @media (max-width:900px){.ostart-in{grid-template-columns:1fr;gap:12px;padding:28px 22px}}
+
+/* pravni tekst u footeru, 20. 12. */
+.ft-legal{max-width:92ch}
+.ft-legal b{color:var(--ink2);font-weight:600}
